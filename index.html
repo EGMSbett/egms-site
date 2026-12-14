@@ -134,6 +134,7 @@ section{padding:76px 0}
 .dog h3{font-size:1.9rem}
 .sex{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);
   border-radius:999px;padding:6px 12px;color:var(--gold2);white-space:nowrap}
+.sex.prod{background:var(--gold);border-color:var(--gold);color:#171106}
 .swatch{height:10px;border-radius:999px}
 .dog dl{margin:0;display:grid;gap:7px;color:var(--muted);font-size:.95rem}
 .dog dl div{display:flex;justify-content:space-between;gap:14px}
@@ -960,9 +961,10 @@ var dogs = [
    photos:[["assets/asset-2362ede6ac4a.jpg","50% 28%"]],
    alt:"Esmeralda, cão do EGMS Bettas Kennel, de pelagem marrom e branca com coleira amarela",
    rows:[]},
-  {name:"Baronesa EGMS", sex:"", badge:"",
-   photos:[["assets/asset-a3bb6b12ed9f.jpg","50% 32%"]],
-   alt:"Baronesa EGMS sentada na rua, de pelagem merle com peito branco",
+  {name:"Baronesa EGMS", sex:"", badge:"Produção nossa", badgeClass:"prod",
+   videos:[["baronesa-video-1","0:22"],["baronesa-video-2","0:11"],["baronesa-video-3","0:22"]],
+   photos:[["assets/asset-a3bb6b12ed9f.jpg","50% 32%"],["assets/asset-1d271e07f3f3.jpg","50% 28%"],["assets/asset-587dd9a0274b.jpg","50% 28%"]],
+   alt:"Baronesa EGMS, produção do EGMS Bettas Kennel, de pelagem merle com peito branco",
    rows:[]},
   {name:"Thanos", sex:"", badge:"",
    videosFirst:true, videos:[["thanos-video-1","0:36"],["thanos-video-2","0:27"]],
@@ -1052,7 +1054,7 @@ dogs.forEach(function(d){
     html += '<div class="dog-soon"><div class="swatch" style="background:' + d.swatch + '" aria-hidden="true"></div>Foto em breve</div>';
   }
   html += '<div class="dog-body"><div class="dog-top"><h3>' + d.name + '</h3><div class="dog-badges">' +
-    (d.badge ? '<span class="sex">' + d.badge + '</span>' : '') +
+    (d.badge ? '<span class="sex' + (d.badgeClass ? ' ' + d.badgeClass : '') + '">' + d.badge + '</span>' : '') +
     (videoItems.length ? '<span class="vid-count">' + videoItems.length + (videoItems.length > 1 ? ' vídeos' : ' vídeo') + '</span>' : '') +
     '</div></div>';
   if (d.rows.length) {
