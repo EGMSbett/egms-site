@@ -160,6 +160,8 @@ section{padding:76px 0}
 .tree-head p{margin:4px 0 0;color:var(--muted)}
 .tree-close{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;
   color:var(--cream);font-size:1.3rem;cursor:pointer;line-height:1}
+.tree-hint{display:none;color:var(--gold2);font-size:.85rem;font-weight:700;margin:8px 0 0}
+@media (max-width:719px){.tree-hint{display:block}}
 .tree-scroll{overflow-x:auto;padding:10px 2px 4px}
 .ped-tree{display:grid;grid-template-columns:1.1fr 1.1fr 1.1fr 1.1fr;grid-template-rows:repeat(8,58px);
   gap:7px;min-width:600px}
@@ -1162,6 +1164,7 @@ treeModal.innerHTML =
   '<div class="tree-sheet">' +
     '<div class="tree-head"><div><h3 id="tree-title"></h3><p>Árvore genealógica registrada na AIC</p></div>' +
     '<button type="button" class="tree-close" aria-label="Fechar árvore">×</button></div>' +
+    '<p class="tree-hint">Arraste para o lado para ver avós e bisavós &rarr;</p>' +
     '<div class="tree-scroll"><div class="ped-tree" id="ped-tree"></div></div>' +
     '<p class="tree-note">Genealogia conforme a ficha do cão na AIC (Associação Intercontinental de Cinofilia). Posições sem nome são as que a AIC não exibe na árvore. Para o documento oficial, chame no WhatsApp.</p>' +
   '</div>';
