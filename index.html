@@ -561,7 +561,7 @@ footer a{color:var(--gold2)}
   <div class="wrap">
     <div class="sec-head">
       <h2>Nossos <span class="gold">cães</span></h2>
-      <p>Conheça os cães do canil nas fotos e nos vídeos reais. Toque nas miniaturas para ver mais fotos de cada um — as com o botão dourado são vídeos, é só tocar para assistir. Abra o pedigree no IBC Pedex quando houver registro e confira pai e mãe de cada cão no cartão — dados da genealogia registrada na AIC — ou chame no WhatsApp para saber sobre disponibilidade e próximas ninhadas.</p>
+      <p>Conheça os cães do canil nas fotos e nos vídeos reais. Toque nas miniaturas para ver mais fotos de cada um — as com o botão dourado são vídeos, é só tocar para assistir. Confira pai e mãe de cada cão no cartão e abra a árvore genealógica completa — do IBC Pedex ou da AIC — ou chame no WhatsApp para saber sobre disponibilidade e próximas ninhadas.</p>
     </div>
 
     <div class="filters" role="group" aria-label="Filtrar cães por sexo">
@@ -970,13 +970,15 @@ footer a{color:var(--gold2)}
    Quando os pedigrees digitais da AIC forem emitidos, hospedar cada PDF em assets/pedigrees/ e preencher
    pedigreeAIC com esse caminho para o botão "Pedigree AIC" aparecer no cartão. */
 var dogs = [
-  {name:"Scarface", sex:"macho", badge:"Macho",
+  {name:"Scarface",
+   treeIBC:{pai:"Braddock Mota MTK",mae:"CJS Kennel Jade",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"2,07%"}, sex:"macho", badge:"Macho",
    videos:[["scarface-video","0:07"],["scarface-video-2","0:21"]],
    photos:[["assets/asset-f3d6cfcfb13c.jpg","50% 32%"],["assets/asset-5bc58789c134.jpg","50% 38%"],["assets/asset-0bda37bb2614.jpg","50% 45%"],["assets/asset-3756c7016385.jpg","50% 30%"]],
    alt:"Scarface, Brazilian Bull lilac tri-color do EGMS Bettas Kennel, em pé na rua com guia amarela",
    rows:[["Raça","Brazilian Bull"],["Cor","Lilac Tri-Color"],["Nascimento","02/11/2025"],["Pai","Braddock MTK"],["Mãe","Jade CJS"],["Registro","IBC Pedex"]],
    pedigree:"https://ibcpedex.com/pedigree/PPI99MIW"},
-  {name:"Magnitsky", sex:"femea", badge:"Fêmea",
+  {name:"Magnitsky",
+   treeIBC:{pai:"Braddock Mota MTK",mae:"CJS Kennel Jade",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"2,07%"}, sex:"femea", badge:"Fêmea",
    photos:[["assets/asset-f711d6f15a74.jpg","50% 22%"],["assets/asset-e89854149fe0.jpg","50% 22%"],["assets/asset-c23626198eb2.jpg","50% 25%"],["assets/asset-3f233962b793.jpg","50% 30%"],["assets/asset-4ebbc49ec318.jpg","50% 35%"],["assets/asset-e03647da0321.jpg","50% 35%"],["assets/asset-44d8582bc9e5.jpg","50% 40%"],["assets/asset-57e085ada85c.jpg","50% 40%"],["assets/asset-bc858e3e4f63.jpg","50% 45%"],["assets/asset-23c9ae9cdfa1.jpg","50% 45%"]],
    alt:"Magnitsky, Brazilian Bull chocolate com mancha branca no peito, sentada na grama olhando para a câmera",
    rows:[["Raça","Brazilian Bull"],["Cor","Chocolate"],["Nascimento","02/11/2025"],["Pai","Braddock MTK"],["Mãe","Jade CJS"],["Registro","IBC Pedex"]],
@@ -987,6 +989,7 @@ var dogs = [
    alt:"Sultão, futuro padreador do EGMS Bettas Kennel, sentado na grama",
    rows:[["Linhagem","Neto do Sheik LPK"],["Papel no canil","Futuro padreador"]]},
   {name:"Gamora",
+   treeIBC:{pai:"Blessed Brasil Grandi Kennel Thanos",mae:"CJS Kennel Jade",avoPaterno:"Gorgonio's Kennel Bull Thaurus",avoPaterna:"Granfina Dani Bull",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Macron Drogo San Bull Rio Ft. Fergas Bull","Owriany Acca da Realeza Pits Kennel","Tânus Maximus Jr of Mota Kennel Ferocious White","Zafira American Style","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"5,74%"},
    tree:{pai:"Thanos Blessed Brasil Grandi Kennel",mae:"Jade CJS Kennel",avoPaterno:"Thaurus Gorgonio's Kennel Bull",avoPaterna:"Granfina Dani Bull",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Macron Drogo San Bull Rio Ft. Fergas Bull","Owriany Acca da Realeza Pits Kennel","Tânus Maximus Jr of Mota K Ferocious","Zafira American Style","Akan Randig Bull Kennel","Reia New Red Kennel","Koda Blue Ferocious White","Athena V Ferocious White"]}, sex:"femea", badge:"Fêmea",
    videos:[["gamora-video-1","0:13"],["gamora-video-2","0:04"],["gamora-video-3","0:40"]],
    photos:[["assets/asset-09860d05c9dc.jpg","50% 32%"],["assets/asset-18c27d9df3e3.jpg","50% 45%"]],
@@ -994,6 +997,7 @@ var dogs = [
    rows:[["Raça","Pit Monster"],["Cor","Lilac Tri-Color"],["Nascimento","16/12/2023"],["Pai","Thanos Blessed Brasil Grandi Kennel"],["Mãe","Jade CJS Kennel"],["Registro","IBC Pedex e AIC"]],
    pedigree:"https://ibcpedex.com/en/pedigrees/PPYCIAZI"},
   {name:"Jade CJS",
+   treeIBC:{pai:"El Guapo NRK Olympus Bull Kennel",mae:"Aya Dani Bull Kennel",avoPaterno:"Akan Randig Bull Kennel",avoPaterna:"New Red Kennel Reia",avoMaterno:"Koda Blue Ferocious White",avoMaterna:"Athena V Ferocious White",bisavos:["Homer Star Red","Balgate Fiona","F3 BB Kennel","Gabbana Randig Bull Kennel","Enzo Ferocious White","Katyness Ferocious White","Colthi Ferocious White of Nelo's Pit","Zara Ferocious White"],coi:"0,20%"},
    tree:{pai:"El Guapo NRK Olympus Bull Kennel",mae:"Aya Dani Bull Kennel",avoPaterno:"Akan Randig Bull Kennel",avoPaterna:"Reia New Red Kennel",avoMaterno:"Koda Blue Ferocious White",avoMaterna:"Athena V Ferocious White",bisavos:["Homer Star Red","Fiona Belgate","F3 BB Kennel","Gabbana Randing Bull Kennel","Enzo Ferocious White","Katyness Ferocious White","Colthi Ferocious White of Nelo's Pit","Zara Ferocious White"]}, sex:"femea", badge:"Matriz",
    videos:[["jade-video","0:25"]],
    photos:[["assets/asset-fa08ddf46da1.jpg","50% 40%"]],
@@ -1030,19 +1034,23 @@ var dogs = [
    photos:[["assets/asset-cd330b289f8e.jpg","50% 35%"],["assets/asset-5234975b44d2.jpg","50% 35%"],["assets/asset-b3939fd3348a.jpg","50% 35%"],["assets/asset-d227aa94616e.jpg","50% 30%"]],
    alt:"Thor, Brazilian Bull preto e branco do EGMS Bettas Kennel, sentado no asfalto",
    rows:[["Raça","Brazilian Bull"],["Cor","Preto e branco"],["Nascimento","17/07/2023"],["Pai","Alcan Ferocious White"],["Mãe","Akyra II Ferocious White"],["Registro","AIC"]]},
-  {name:"Tauros", sex:"macho", badge:"Macho", photos:[],
+  {name:"Tauros",
+   treeIBC:{pai:"Braddock Mota MTK",mae:"CJS Kennel Jade",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"2,07%"}, sex:"macho", badge:"Macho", photos:[],
    swatch:"linear-gradient(90deg,#a893bd,#c3b2d4)",
    rows:[["Raça","Brazilian Bull"],["Cor","Lilac"],["Nascimento","02/11/2025"],["Registro","IBC Pedex"]],
    pedigree:"https://ibcpedex.com/en/pedigrees/PP0AG931"},
-  {name:"Anúbis", sex:"macho", badge:"Macho", photos:[],
+  {name:"Anúbis",
+   treeIBC:{pai:"Braddock Mota MTK",mae:"CJS Kennel Jade",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"2,07%"}, sex:"macho", badge:"Macho", photos:[],
    swatch:"linear-gradient(90deg,#17151a,#33303a)",
    rows:[["Raça","Brazilian Bull"],["Cor","Preto (Black)"],["Nascimento","02/11/2025"],["Registro","IBC Pedex"]],
    pedigree:"https://ibcpedex.com/en/pedigrees/PPV8SJEK"},
-  {name:"Pandora Rabk", sex:"femea", badge:"Fêmea", photos:[],
+  {name:"Pandora Rabk",
+   treeIBC:{pai:"Braddock Mota MTK",mae:"CJS Kennel Jade",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"2,07%"}, sex:"femea", badge:"Fêmea", photos:[],
    swatch:"linear-gradient(90deg,#6d7f96 0 60%,#a08b6d 60%)",
    rows:[["Raça","Brazilian Bull"],["Cor","Blue Sable"],["Nascimento","02/11/2025"],["Registro","IBC Pedex"]],
    pedigree:"https://ibcpedex.com/pedigree/PPNSWDSR"},
-  {name:"Loga", sex:"macho", badge:"Macho", photos:[],
+  {name:"Loga",
+   treeIBC:{pai:"Braddock Mota MTK",mae:"CJS Kennel Jade",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"2,07%"}, sex:"macho", badge:"Macho", photos:[],
    swatch:"linear-gradient(90deg,#8a4b2a,#b06a3b)",
    rows:[["Raça","Brazilian Bull"],["Cor","Vermelho (Red)"],["Nascimento","02/11/2025"],["Registro","IBC Pedex"]],
    pedigree:"https://ibcpedex.com/en/pedigrees/PP3CZVGI"}
@@ -1121,6 +1129,7 @@ dogs.forEach(function(d){
     (d.pedigree ? '<a class="ped" href="' + d.pedigree + '" target="_blank" rel="noopener">Pedigree IBC</a>' : '') +
     (d.pedigreeAIC ? '<a class="ped" href="' + d.pedigreeAIC + '" target="_blank" rel="noopener">Pedigree AIC</a>' : '') +
     (d.tree ? '<button type="button" class="tree-btn" data-tree="' + d.name + '">Árvore AIC</button>' : '') +
+    (d.treeIBC ? '<button type="button" class="tree-btn" data-tree-ibc="' + d.name + '">Árvore IBC</button>' : '') +
     '<a class="ask" href="https://wa.me/5517988109223?text=' + msg + '" target="_blank" rel="noopener">Perguntar</a>' +
     '</div></div>';
   card.innerHTML = html;
@@ -1162,31 +1171,37 @@ treeModal.setAttribute("aria-modal", "true");
 treeModal.setAttribute("aria-labelledby", "tree-title");
 treeModal.innerHTML =
   '<div class="tree-sheet">' +
-    '<div class="tree-head"><div><h3 id="tree-title"></h3><p>Árvore genealógica registrada na AIC</p></div>' +
+    '<div class="tree-head"><div><h3 id="tree-title"></h3><p id="tree-sub">Árvore genealógica registrada na AIC</p></div>' +
     '<button type="button" class="tree-close" aria-label="Fechar árvore">×</button></div>' +
     '<p class="tree-hint">Arraste para o lado para ver avós e bisavós &rarr;</p>' +
     '<div class="tree-scroll"><div class="ped-tree" id="ped-tree"></div></div>' +
-    '<p class="tree-note">Genealogia conforme a ficha do cão na AIC (Associação Intercontinental de Cinofilia). Posições sem nome são as que a AIC não exibe na árvore. Para o documento oficial, chame no WhatsApp.</p>' +
+    '<p class="tree-note" id="tree-note">Genealogia conforme a ficha do cão na AIC (Associação Intercontinental de Cinofilia). Posições sem nome são as que a AIC não exibe na árvore. Para o documento oficial, chame no WhatsApp.</p>' +
   '</div>';
 document.body.appendChild(treeModal);
-function pedNode(label, name, cls){
+function pedNode(label, name, cls, emptyLabel){
   var empty = !name;
   return '<div class="ped-node ' + cls + (empty ? ' empty' : '') + '"><span>' + label + '</span><b>' +
-    (empty ? 'Não consta na AIC' : name) + '</b></div>';
+    (empty ? (emptyLabel || 'Não consta na AIC') : name) + '</b></div>';
 }
-function openTree(d){
-  var t = d.tree;
+function openTree(d, source){
+  var isIBC = source === "ibc";
+  var t = isIBC ? d.treeIBC : d.tree;
+  var emptyLabel = isIBC ? "Não consta no IBC" : "Não consta na AIC";
   var b = t.bisavos || [];
   document.getElementById("tree-title").textContent = d.name;
+  document.getElementById("tree-sub").textContent = isIBC ? "Árvore genealógica registrada no IBC Pedex" : "Árvore genealógica registrada na AIC";
+  document.getElementById("tree-note").innerHTML = isIBC
+    ? 'Genealogia conforme o pedigree do cão no IBC Pedex (International Breed Certificate).' + (t.coi ? ' Consanguinidade (COI): ' + t.coi + '.' : '') + ' <a href="' + d.pedigree + '" target="_blank" rel="noopener">Ver o pedigree completo no IBC Pedex</a>.'
+    : 'Genealogia conforme a ficha do cão na AIC (Associação Intercontinental de Cinofilia). Posições sem nome são as que a AIC não exibe na árvore. Para o documento oficial, chame no WhatsApp.';
   document.getElementById("ped-tree").innerHTML =
-    pedNode("Cão", d.name, "self") +
-    pedNode("Pai", t.pai, "g1a") + pedNode("Mãe", t.mae, "g1b") +
-    pedNode("Avô paterno", t.avoPaterno, "g2a") + pedNode("Avó paterna", t.avoPaterna, "g2b") +
-    pedNode("Avô materno", t.avoMaterno, "g2c") + pedNode("Avó materna", t.avoMaterna, "g2d") +
-    pedNode("Bisavô", b[0], "g3") + pedNode("Bisavó", b[1], "g3") +
-    pedNode("Bisavô", b[2], "g3") + pedNode("Bisavó", b[3], "g3") +
-    pedNode("Bisavô", b[4], "g3") + pedNode("Bisavó", b[5], "g3") +
-    pedNode("Bisavô", b[6], "g3") + pedNode("Bisavó", b[7], "g3");
+    pedNode("Cão", d.name, "self", emptyLabel) +
+    pedNode("Pai", t.pai, "g1a", emptyLabel) + pedNode("Mãe", t.mae, "g1b", emptyLabel) +
+    pedNode("Avô paterno", t.avoPaterno, "g2a", emptyLabel) + pedNode("Avó paterna", t.avoPaterna, "g2b", emptyLabel) +
+    pedNode("Avô materno", t.avoMaterno, "g2c", emptyLabel) + pedNode("Avó materna", t.avoMaterna, "g2d", emptyLabel) +
+    pedNode("Bisavô", b[0], "g3", emptyLabel) + pedNode("Bisavó", b[1], "g3", emptyLabel) +
+    pedNode("Bisavô", b[2], "g3", emptyLabel) + pedNode("Bisavó", b[3], "g3", emptyLabel) +
+    pedNode("Bisavô", b[4], "g3", emptyLabel) + pedNode("Bisavó", b[5], "g3", emptyLabel) +
+    pedNode("Bisavô", b[6], "g3", emptyLabel) + pedNode("Bisavó", b[7], "g3", emptyLabel);
   treeModal.classList.add("open");
   treeModal.querySelector(".tree-close").focus();
 }
@@ -1197,7 +1212,13 @@ document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeT
 document.querySelectorAll("[data-tree]").forEach(function(btn){
   btn.addEventListener("click", function(){
     var d = dogs.find(function(x){ return x.name === btn.dataset.tree; });
-    if (d && d.tree) openTree(d);
+    if (d && d.tree) openTree(d, "aic");
+  });
+});
+document.querySelectorAll("[data-tree-ibc]").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    var d = dogs.find(function(x){ return x.name === btn.dataset.treeIbc; });
+    if (d && d.treeIBC) openTree(d, "ibc");
   });
 });
 
