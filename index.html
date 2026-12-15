@@ -445,14 +445,20 @@ footer a{color:var(--gold2)}
   .sultao-video{grid-column:1/-1;width:min(300px,100%);justify-self:center}
   .jade-video-tile{width:110px}
 }
-@media(max-width:1080px){.navlinks a:not(.btn){display:none}}
+@media(max-width:1080px){
+  nav .wrap{flex-wrap:wrap;min-height:0;padding-top:8px}
+  .navlinks{order:3;width:100%;overflow-x:auto;gap:2px;padding:2px 0 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .navlinks::-webkit-scrollbar{display:none}
+  .navlinks a:not(.btn){display:block;font-size:.92rem;padding:8px 10px}
+  .navlinks .btn{display:none}
+  #filhotes{scroll-margin-top:130px}
+}
 @media(max-width:900px){
   .hero .wrap{grid-template-columns:1fr;padding-top:40px}
   .about-grid,.dogs{grid-template-columns:1fr 1fr}
   .sultao-grid,.pup-grid,.cruza-grid{grid-template-columns:1fr}
   .cruza-art{max-width:380px}
   .prod-grid{gap:12px}
-  .navlinks a:not(.btn){display:none}
 }
 @media(max-width:580px){
   .about-grid,.dogs{grid-template-columns:1fr}
