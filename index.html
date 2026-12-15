@@ -102,6 +102,10 @@ nav .btn{padding:10px 18px;min-height:44px}
 .kicker{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:7px 14px;
   font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2)}
 .hero h1{font-size:clamp(3rem,8.5vw,6.2rem);margin:20px 0 6px;line-height:1.1}
+.hero-title-row{display:flex;align-items:flex-end;justify-content:center;gap:clamp(4px,2vw,26px)}
+.hero-title-row h1{margin:20px 0 6px}
+.hero-dog{width:clamp(96px,17vw,200px);height:auto;background:transparent;flex:0 1 auto}
+.hero-dog-flip{transform:scaleX(-1)}
 .hero h1 .outline{color:transparent;-webkit-text-stroke:2px var(--gold2)}
 .hero p.lead{font-size:1.15rem;color:var(--muted);max-width:34rem;margin:14px auto 28px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
@@ -524,12 +528,19 @@ footer a{color:var(--gold2)}
 <header class="hero" id="inicio">
   <div class="wrap">
     <div>
-      <video class="hero-logo hero-logo-video" autoplay muted loop playsinline preload="metadata" poster="assets/logo-animada-poster.png" aria-label="Logo animada do EGMS Bettas Kennel — os dois cães da logo se mexendo">
-        <source src="assets/videos/logo-animada.webm" type="video/webm">
-        <source src="assets/videos/logo-animada.mp4" type="video/mp4">
-      </video>
+      <img class="hero-logo" src="assets/asset-eccfd3a51260.jpg" alt="Logo oficial do EGMS Bettas Kennel — dois bulls dourados com coroa e louros">
       <span class="kicker">Catanduva · SP — Pit Monster/Brazilian Bull</span>
-      <h1><span class="sr-only">EGMS Bettas Kennel — canil de Pit Monster/Brazilian Bull em Catanduva-SP. </span>Força,<br><span class="outline">genética</span><br>e presença.</h1>
+      <div class="hero-title-row">
+        <video class="hero-dog" autoplay muted loop playsinline preload="metadata" poster="assets/cao-chocolate-poster.png" aria-label="Cão chocolate da logo do EGMS Bettas Kennel se mexendo">
+          <source src="assets/videos/cao-chocolate.webm" type="video/webm">
+          <source src="assets/videos/cao-chocolate.mp4" type="video/mp4">
+        </video>
+        <h1><span class="sr-only">EGMS Bettas Kennel — canil de Pit Monster/Brazilian Bull em Catanduva-SP. </span>Força,<br><span class="outline">genética</span><br>e presença.</h1>
+        <video class="hero-dog hero-dog-flip" autoplay muted loop playsinline preload="metadata" poster="assets/cao-preto-poster.png" aria-label="Cão preto da logo do EGMS Bettas Kennel se mexendo">
+          <source src="assets/videos/cao-preto.webm" type="video/webm">
+          <source src="assets/videos/cao-preto.mp4" type="video/mp4">
+        </video>
+      </div>
       <p class="lead">O EGMS Bettas Kennel cria Pit Monster/Brazilian Bull de linhagens consagradas, com pedigree registrado no IBC, genealogia registrada na AIC e origem aberta para você conferir antes de decidir. <strong style="color:var(--cream)">Enviamos filhotes para todos os estados do Brasil.</strong></p>
       <div class="hero-cta">
         <a class="btn wa" href="https://wa.me/5517988109223?text=Ol%C3%A1!%20Quero%20saber%20sobre%20os%20filhotes%20do%20EGMS%20Bettas%20Kennel." target="_blank" rel="noopener">Falar no WhatsApp</a>
