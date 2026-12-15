@@ -1320,8 +1320,9 @@ function playVideoIn(container, src, poster, label){
   return v;
 }
 document.addEventListener("play", function(e){
+  if (e.target.classList && e.target.classList.contains("hero-dog")) return;
   document.querySelectorAll("video").forEach(function(v){
-    if (v !== e.target && !v.paused) v.pause();
+    if (v !== e.target && !v.paused && !(v.classList && v.classList.contains("hero-dog"))) v.pause();
   });
 }, true);
 document.querySelectorAll("[data-video]").forEach(function(tile){
