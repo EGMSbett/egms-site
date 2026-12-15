@@ -1312,7 +1312,7 @@ function playVideoIn(container, src, poster, label){
 }
 document.addEventListener("play", function(e){
   document.querySelectorAll("video").forEach(function(v){
-    if (v !== e.target && !v.paused) v.pause();
+    if (v !== e.target && !v.paused && !(v.classList && v.classList.contains("hero-dog"))) v.pause();
   });
 }, true);
 document.querySelectorAll("[data-video]").forEach(function(tile){
