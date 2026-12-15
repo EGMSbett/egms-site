@@ -138,10 +138,6 @@ section{padding:76px 0}
 .verse{margin:26px auto 0;max-width:720px;text-align:center;padding:20px 22px;border:1px solid rgba(212,175,55,.35);border-radius:16px;background:linear-gradient(180deg,rgba(212,175,55,.08),rgba(212,175,55,.02))}
 .verse p{margin:0;font-size:1.08rem;line-height:1.55;font-style:italic;color:#f3e9cf}
 .verse cite{display:block;margin-top:10px;font-style:normal;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
-.holiday{display:none;background:linear-gradient(90deg,#3a2c07,#6b5310 30%,#a8841c 50%,#6b5310 70%,#3a2c07);border-bottom:1px solid rgba(212,175,55,.5);text-align:center;padding:14px 18px}
-.holiday.on{display:block}
-.holiday b{display:block;font-size:1.06rem;letter-spacing:.04em;color:#fff7dd;text-transform:uppercase}
-.holiday span{display:block;margin-top:3px;font-size:.92rem;color:#f3e9cf}
 #sultao{background:radial-gradient(800px 460px at 15% 0%,#2a1f0d,var(--bg) 65%);border-block:1px solid var(--line)}
 .sultao-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:44px;align-items:center}
 .sultao-grid h2{font-size:clamp(2.6rem,6vw,4.4rem);margin:16px 0 6px}
@@ -528,11 +524,6 @@ footer a{color:var(--gold2)}
     </div>
   </div>
 </nav>
-
-<div class="holiday" id="holiday" role="note" aria-label="Mensagem de Natal e Ano Novo do EGMS Bettas Kennel">
-  <b>&#127876; Feliz Natal e um próspero Ano Novo! &#10024;</b>
-  <span>Nós do EGMS Bettas Kennel desejamos a todos vocês.</span>
-</div>
 
 <header class="hero" id="inicio">
   <div class="wrap">
@@ -1795,13 +1786,15 @@ document.getElementById("contract-download").addEventListener("click", function(
 </script>
 <script>
 (function(){
-  try{
-    var hoje = new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo'}).format(new Date());
-    if(hoje >= '2026-12-15' && hoje <= '2027-01-05'){
-      var el = document.getElementById('holiday');
-      if(el) el.classList.add('on');
-    }
-  }catch(e){}
+  var dogs=document.querySelectorAll('.hero-dog');
+  function play(v){ try{ v.muted=true; var pr=v.play(); if(pr&&pr.catch){pr.catch(function(){});} }catch(e){} }
+  dogs.forEach(function(v){
+    play(v);
+    v.addEventListener('canplay',function(){play(v);});
+    v.addEventListener('loadeddata',function(){play(v);});
+  });
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden){ dogs.forEach(play); } });
+  setTimeout(function(){ dogs.forEach(play); },1200);
 })();
 </script>
 </body>
