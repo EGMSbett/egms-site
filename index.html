@@ -41,8 +41,8 @@
 {"@type":"Question","name":"Os filhotes têm pedigree?","acceptedAnswer":{"@type":"Answer","text":"Sim. Os cães do EGMS Bettas Kennel são registrados no IBC, e a genealogia de cada um pode ser consultada publicamente no IBC Pedex — os links estão nos cartões dos cães, aqui nesta página."}},
 {"@type":"Question","name":"Onde fica o canil? Vocês entregam em outra cidade?","acceptedAnswer":{"@type":"Answer","text":"O canil fica em Catanduva-SP e enviamos filhotes para todos os estados do Brasil. O frete fica por conta do comprador e a logística é combinada no WhatsApp."}},
 {"@type":"Question","name":"Com que idade o filhote é entregue?","acceptedAnswer":{"@type":"Answer","text":"Após os 60 dias de vida, para garantir o desmame completo e a socialização inicial com a mãe e os irmãos de ninhada."}},
-{"@type":"Question","name":"Quais as formas de pagamento?","acceptedAnswer":{"@type":"Answer","text":"Pix à vista ou cartão de crédito parcelado na maquininha, com os juros da operadora. A compra é registrada em contrato de compra e venda. Valores e disponibilidade atualizados são passados direto no WhatsApp."}},
-{"@type":"Question","name":"Como funciona a reserva do filhote?","acceptedAnswer":{"@type":"Answer","text":"A reserva é confirmada com o sinal de 30% do valor do filhote, abatido do valor final no contrato. A ordem de escolha segue a ordem do pagamento da reserva, e a primeira escolha é do canil. Até a entrega, você acompanha o filhote com fotos e vídeos e pode escolher o nome que vai no pedigree."}},
+{"@type":"Question","name":"Quais as formas de pagamento?","acceptedAnswer":{"@type":"Answer","text":"Pix à vista ou cartão de crédito parcelado online, com os juros do parcelamento calculados pela operadora e mostrados antes da confirmação. A reserva pode ser paga online pelo site e a compra é registrada em contrato de compra e venda. Valores e disponibilidade atualizados são passados direto no WhatsApp."}},
+{"@type":"Question","name":"Como funciona a reserva do filhote?","acceptedAnswer":{"@type":"Answer","text":"A reserva é confirmada com o sinal de 10% do valor do filhote, abatido do valor final no contrato. A ordem de escolha segue a ordem do pagamento da reserva, e a primeira escolha é do canil. Até a entrega, você acompanha o filhote com fotos e vídeos e pode escolher o nome que vai no pedigree."}},
 {"@type":"Question","name":"O que acompanha o filhote na entrega?","acceptedAnswer":{"@type":"Answer","text":"Doses de vacina polivalente V10 importada, vermifugação (incluindo giárdia), carteira de vacinação em dia, atestado médico de saúde, pedigree (IBC, ABBR, ABKC ou CBKC, conforme o registro da ninhada) e uma amostra da ração usada no canil."}},
 {"@type":"Question","name":"Vocês enviam para todo o Brasil?","acceptedAnswer":{"@type":"Answer","text":"Sim, enviamos filhotes para todos os estados do Brasil, a partir de Catanduva-SP. O frete e a logística são combinados no WhatsApp e ficam por conta do comprador."}},
 {"@type":"Question","name":"Como acompanho as ninhadas e o dia a dia do canil?","acceptedAnswer":{"@type":"Answer","text":"Pelo Instagram @kennelbettas, onde o canil publica os cães, os filhotes e os bastidores da criação."}}]}
@@ -379,6 +379,16 @@ footer a{color:var(--gold2)}
 .pay-card p{color:var(--muted);margin:0 0 12px}
 .pay-card ul{margin:0;padding-left:20px;color:var(--muted);display:grid;gap:6px}
 .pay-card ul b{color:var(--cream)}
+.pay-online{background:linear-gradient(180deg,#241a08,var(--bg2));border:1px solid var(--gold);border-radius:20px;padding:28px;margin-bottom:18px}
+.pay-online h3{font-size:1.45rem;margin-bottom:6px}
+.pay-online p{color:var(--muted);margin:0 0 18px;max-width:44rem}
+.pay-online .pay-actions{display:flex;gap:12px;flex-wrap:wrap}
+.pay-btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:14px 22px;font-weight:800;font-size:1rem;text-decoration:none}
+.pay-btn.main{background:var(--gold);color:#171106}
+.pay-btn.ghost{border:1px solid var(--gold);color:var(--gold2);background:transparent}
+.pay-online .pay-note{margin:14px 0 0;font-size:.9rem}
+.reserva-calc{display:grid;grid-template-columns:1fr 1.2fr;gap:16px;align-items:end;margin-bottom:18px}
+@media (max-width:640px){.reserva-calc{grid-template-columns:1fr}}
 .sim{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:28px;margin-bottom:56px}
 .sim h3{font-size:1.45rem;margin-bottom:6px}
 .sim>p{color:var(--muted);margin:0 0 20px;max-width:42rem}
@@ -872,7 +882,7 @@ footer a{color:var(--gold2)}
         </div>
         <div class="step">
           <div class="n">3</div>
-          <div><h3>Reserve o seu</h3><p>A reserva é confirmada com o sinal de <strong>30% do valor do filhote</strong>, no Pix à vista ou no cartão de crédito parcelado, com contrato de compra e venda. A reserva garante o filhote escolhido até a entrega. <a href="#pagamento" style="color:var(--gold2);font-weight:700">Ver pagamento e contrato</a></p></div>
+          <div><h3>Reserve o seu</h3><p>A reserva é confirmada com o sinal de <strong>10% do valor do filhote</strong>, no Pix ou no cartão de crédito parcelado online, com contrato de compra e venda. A reserva garante o filhote escolhido até a entrega. <a href="#pagamento" style="color:var(--gold2);font-weight:700">Ver pagamento e contrato</a></p></div>
         </div>
         <div class="step">
           <div class="n">4</div>
@@ -887,7 +897,7 @@ footer a{color:var(--gold2)}
         <h3>Como funciona a <span class="gold">reserva</span></h3>
         <p>Criamos por amor à raça e consideramos os filhotes aqui nascidos únicos e especiais. Por isso, a reserva é um compromisso dos dois lados:</p>
         <ul class="check-list">
-          <li>A reserva é confirmada com o pagamento de <b>30% do valor do filhote</b>, que entra como sinal e é abatido do valor final no contrato de compra e venda. O restante é pago até a entrega, conforme combinado.</li>
+          <li>A reserva é confirmada com o pagamento de <b>10% do valor do filhote</b>, que entra como sinal e é abatido do valor final no contrato de compra e venda. O restante é pago até a entrega, conforme combinado.</li>
           <li>Na reserva, você é informado da sua <b>ordem na fila de escolha</b>, definida pela ordem do pagamento. A primeira escolha é sempre do canil, que decide se coloca o exemplar à disposição para venda.</li>
           <li>Até a entrega, o canil cuida do seu filhote e mantém você informado do crescimento e do desenvolvimento com <b>fotos e vídeos</b>, além de dicas de saúde, alimentação e criação.</li>
           <li>Você escolhe o <b>nome do filhote</b>, que consta no documento de registro (pedigree) após o cadastro.</li>
@@ -931,11 +941,11 @@ footer a{color:var(--gold2)}
           <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#f5c542" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5 20.5 12 12 20.5 3.5 12Z"/><path d="M8.8 8.8h.01M15.2 8.8h.01M8.8 15.2h.01M15.2 15.2h.01" stroke-linecap="round" stroke-width="2.6"/></svg>
         </div>
         <h3>Pix à vista</h3>
-        <p>Pagamento instantâneo, ideal para garantir a reserva do filhote na hora.</p>
+        <p>Pagamento instantâneo, ideal para garantir a reserva do filhote na hora — online pelo site ou no fechamento pelo WhatsApp.</p>
         <ul>
-          <li>A <b>chave Pix é enviada no fechamento</b>, pelo WhatsApp oficial do canil: <b>(17) 98810-9223</b>.</li>
-          <li>Antes de confirmar, <b>confira o nome do recebedor</b> na tela do seu banco.</li>
-          <li>Envie o <b>comprovante</b> no WhatsApp para confirmar a reserva.</li>
+          <li>Na <b>reserva online</b>, o Pix é pago na página segura da operadora, com o nome do recebedor na tela.</li>
+          <li>Para o valor total, a <b>chave Pix é enviada no fechamento</b>, pelo WhatsApp oficial do canil: <b>(17) 98810-9223</b>.</li>
+          <li>Antes de confirmar, <b>confira o nome do recebedor</b> na tela do seu banco e envie o <b>comprovante</b> no WhatsApp.</li>
         </ul>
       </article>
       <article class="pay-card">
@@ -943,18 +953,38 @@ footer a{color:var(--gold2)}
           <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f5c542" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 9.5h19M6 15h4"/></svg>
         </div>
         <h3>Cartão de crédito parcelado</h3>
-        <p>Parcele o valor do filhote no cartão de crédito, direto na maquininha do canil.</p>
+        <p>Parcele online, pelo link de pagamento — sem precisar vir ao canil.</p>
         <ul>
-          <li>Parcelamento <b>na maquininha</b>, nas condições da operadora.</li>
-          <li>Os <b>juros da operadora</b> são informados antes de passar o cartão.</li>
-          <li>Simule abaixo o valor de cada parcela e confirme no WhatsApp.</li>
+          <li>Parcelamento em <b>até 12x</b> no fechamento online.</li>
+          <li>Os <b>juros do parcelamento são calculados pela operadora</b> e o valor de cada parcela aparece na tela <b>antes de você confirmar</b>.</li>
+          <li>Para o valor total do filhote, o canil envia um <b>link individual</b> no WhatsApp, depois do contrato.</li>
         </ul>
       </article>
     </div>
 
+    <div class="pay-online">
+      <h3>Reserve online — 10% do valor do filhote</h3>
+      <p>A reserva é de <b>10% do valor do filhote</b>, abatida do valor final no contrato. Combine o valor do filhote com o canil no WhatsApp, calcule os 10% abaixo e pague pelo Mercado Pago — <b>Pix ou cartão de crédito em até 12x</b>, com os juros do parcelamento calculados pela operadora e mostrados antes da confirmação. Vale para filhotes disponíveis e próximas ninhadas.</p>
+      <div class="reserva-calc">
+        <div class="field">
+          <label for="reserva-valor">Valor do filhote (R$)</label>
+          <input id="reserva-valor" type="number" inputmode="decimal" min="0" step="50" placeholder="Ex.: 5000">
+        </div>
+        <div class="sim-result" aria-live="polite">
+          <b id="reserva-resultado">—</b>
+          <span id="reserva-detalhe">Digite o valor do filhote para calcular a reserva de 10%.</span>
+        </div>
+      </div>
+      <div class="pay-actions">
+        <a class="pay-btn main" href="https://link.mercadopago.com.br/egmsbettaskennel" target="_blank" rel="noopener">Pagar reserva — Pix ou cartão</a>
+        <a class="pay-btn ghost" href="https://wa.me/5517988109223?text=Ol%C3%A1!%20Paguei%20a%20reserva%20do%20filhote%20pelo%20site%20e%20quero%20confirmar." target="_blank" rel="noopener">Confirmar no WhatsApp</a>
+      </div>
+      <p class="pay-note">Na página do Mercado Pago, <b>digite exatamente o valor da reserva calculado acima</b>. O pagamento é processado na página segura do Mercado Pago; depois de pagar, confirme no WhatsApp para assinar o contrato. A reserva só é confirmada com o valor recebido e o contrato assinado. O saldo pode ser pago por link individual enviado pelo canil.</p>
+    </div>
+
     <div class="sim">
       <h3>Simule as parcelas</h3>
-      <p>Digite o valor combinado do filhote e escolha o número de parcelas para estimar quanto fica por mês no cartão. É uma simulação sem os juros da operadora — o valor final de cada parcela é confirmado na maquininha, antes do pagamento.</p>
+      <p>Digite o valor combinado do filhote e escolha o número de parcelas para estimar quanto fica por mês no cartão. É uma simulação sem os juros da operadora — no fechamento online, a operadora calcula os juros do parcelamento e mostra o valor final de cada parcela antes de você confirmar.</p>
       <div class="sim-row">
         <div class="field">
           <label for="sim-valor">Valor do filhote (R$)</label>
@@ -1021,7 +1051,7 @@ footer a{color:var(--gold2)}
               <span style="font-weight:700;font-size:.92rem">Forma de pagamento</span>
               <div class="pay-choice" role="radiogroup" aria-label="Forma de pagamento">
                 <label><input type="radio" name="c-pagamento" value="pix" checked><b>Pix à vista</b><span>Pagamento instantâneo, chave enviada no fechamento.</span></label>
-                <label><input type="radio" name="c-pagamento" value="cartao"><b>Cartão de crédito</b><span>Parcelado na maquininha, juros da operadora.</span></label>
+                <label><input type="radio" name="c-pagamento" value="cartao"><b>Cartão de crédito</b><span>Parcelado online, juros calculados pela operadora.</span></label>
               </div>
             </div>
             <div class="field"><label for="c-parcelas">Parcelas no cartão</label>
@@ -1067,11 +1097,11 @@ footer a{color:var(--gold2)}
       </details>
       <details>
         <summary>Quais as formas de pagamento?</summary>
-        <div class="a"><p>Pix à vista ou cartão de crédito parcelado na maquininha, com os juros da operadora. A compra é registrada em contrato de compra e venda — você pode <a href="#pagamento" style="color:var(--gold2);font-weight:700">simular as parcelas e montar o contrato aqui no site</a>. Valores e disponibilidade atualizados são passados direto no WhatsApp.</p></div>
+        <div class="a"><p>Pix à vista ou cartão de crédito parcelado online, com os juros do parcelamento calculados pela operadora e mostrados antes da confirmação. A reserva pode ser paga online pelo site e a compra é registrada em contrato de compra e venda — você pode <a href="#pagamento" style="color:var(--gold2);font-weight:700">simular as parcelas e montar o contrato aqui no site</a>. Valores e disponibilidade atualizados são passados direto no WhatsApp.</p></div>
       </details>
       <details>
         <summary>Como funciona a reserva do filhote?</summary>
-        <div class="a"><p>A reserva é confirmada com o sinal de 30% do valor do filhote, abatido do valor final no contrato. A ordem de escolha segue a ordem do pagamento da reserva, e a primeira escolha é do canil. Até a entrega, você acompanha o filhote com fotos e vídeos e pode escolher o nome que vai no pedigree. Em caso de desistência do comprador, o sinal não é devolvido (arras penitencial, art. 420 do Código Civil) — os detalhes estão na seção de filhotes, aqui nesta página.</p></div>
+        <div class="a"><p>A reserva é confirmada com o sinal de 10% do valor do filhote, abatido do valor final no contrato. A ordem de escolha segue a ordem do pagamento da reserva, e a primeira escolha é do canil. Até a entrega, você acompanha o filhote com fotos e vídeos e pode escolher o nome que vai no pedigree. Em caso de desistência do comprador, o sinal não é devolvido (arras penitencial, art. 420 do Código Civil) — os detalhes estão na seção de filhotes, aqui nesta página.</p></div>
       </details>
       <details>
         <summary>O que acompanha o filhote na entrega?</summary>
@@ -1455,7 +1485,7 @@ function simular(){
   }
   if (n === 1) {
     out.textContent = brl(v) + " à vista";
-    det.textContent = "No Pix ou em 1x no cartão. Parcelando, os juros da operadora são confirmados na maquininha.";
+    det.textContent = "No Pix ou em 1x no cartão. Parcelando, os juros da operadora são calculados e mostrados no fechamento online, antes da confirmação.";
   } else {
     out.textContent = n + "x de " + brl(v / n);
     det.textContent = "Total de " + brl(v) + " sem os juros da operadora. No Pix à vista: " + brl(v) + ".";
@@ -1493,7 +1523,7 @@ function dados(){
   } else {
     forma = "no cartão de crédito, em " + parcelas + (parcelas === 1 ? " parcela" : " parcelas") +
       (total > 0 ? " de aproximadamente " + brl(restante / parcelas) : "") +
-      ", processado na maquininha do vendedor, acrescido dos juros da operadora informados antes da transação" +
+      ", processado pela operadora de pagamentos online, acrescido dos juros do parcelamento calculados pela operadora e informados antes da confirmação" +
       (sinal > 0 && total > 0 ? ", após o sinal/reserva de " + brl(sinal) : "");
   }
   return {
@@ -1534,7 +1564,7 @@ function renderContrato(){
     "<h4>2. Do preço e do pagamento</h4>" +
     "<p>O preço total da compra é de " + fill(d.total > 0 ? brl(d.total) : "", "R$ ________________") +
       ", a ser pago " + esc(d.forma) + ".</p>" +
-    "<p>A reserva do filhote se confirma com o pagamento do sinal de 30% (trinta por cento) do valor do filhote, ou do valor total, e com o envio do comprovante ao vendedor pelo WhatsApp oficial. O sinal integra o preço final e constitui arras penitencial: em caso de desistência por parte do comprador, não será devolvido, nos termos do art. 420 do Código Civil. A ordem de escolha do filhote segue a ordem do pagamento da reserva, cabendo sempre ao canil a primeira escolha. Até a entrega, o vendedor manterá o comprador informado do desenvolvimento do filhote por fotos e vídeos.</p>" +
+    "<p>A reserva do filhote se confirma com o pagamento do sinal de 10% (dez por cento) do valor do filhote, ou do valor total, e com o envio do comprovante ao vendedor pelo WhatsApp oficial. O sinal integra o preço final e constitui arras penitencial: em caso de desistência por parte do comprador, não será devolvido, nos termos do art. 420 do Código Civil. A ordem de escolha do filhote segue a ordem do pagamento da reserva, cabendo sempre ao canil a primeira escolha. Até a entrega, o vendedor manterá o comprador informado do desenvolvimento do filhote por fotos e vídeos.</p>" +
     "<h4>3. Da entrega</h4>" +
     "<p>O filhote será entregue com pelo menos 60 (sessenta) dias de vida" +
       (d.entrega ? ", com entrega prevista para " + fill(d.entrega, "") : "") +
@@ -1594,7 +1624,7 @@ document.getElementById("contract-download").addEventListener("click", function(
     "2. DO PREÇO E DO PAGAMENTO",
     "O preço total da compra é de " + (d.total > 0 ? brl(d.total) : "R$ ________________") +
       ", a ser pago " + d.forma + ".",
-    "A reserva do filhote se confirma com o pagamento do sinal de 30% (trinta por cento) do valor do filhote, ou do valor total, e com o envio do comprovante ao vendedor pelo WhatsApp oficial. O sinal integra o preço final e constitui arras penitencial: em caso de desistência por parte do comprador, não será devolvido, nos termos do art. 420 do Código Civil. A ordem de escolha do filhote segue a ordem do pagamento da reserva, cabendo sempre ao canil a primeira escolha. Até a entrega, o vendedor manterá o comprador informado do desenvolvimento do filhote por fotos e vídeos.",
+    "A reserva do filhote se confirma com o pagamento do sinal de 10% (dez por cento) do valor do filhote, ou do valor total, e com o envio do comprovante ao vendedor pelo WhatsApp oficial. O sinal integra o preço final e constitui arras penitencial: em caso de desistência por parte do comprador, não será devolvido, nos termos do art. 420 do Código Civil. A ordem de escolha do filhote segue a ordem do pagamento da reserva, cabendo sempre ao canil a primeira escolha. Até a entrega, o vendedor manterá o comprador informado do desenvolvimento do filhote por fotos e vídeos.",
     "",
     "3. DA ENTREGA",
     "O filhote será entregue com pelo menos 60 (sessenta) dias de vida" +
@@ -1705,6 +1735,21 @@ document.getElementById("contract-download").addEventListener("click", function(
     if(Math.abs(dx)>40) show(dx<0?idx+1:idx-1);
     x0=null;
   },{passive:true});
+})();
+</script>
+<script>
+(function(){
+  var inp=document.getElementById('reserva-valor'),res=document.getElementById('reserva-resultado'),det=document.getElementById('reserva-detalhe');
+  if(!inp||!res||!det)return;
+  function fmt(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});}
+  function calc(){
+    var v=parseFloat(inp.value);
+    if(!v||v<=0){res.textContent='—';det.textContent='Digite o valor do filhote para calcular a reserva de 10%.';return;}
+    var r=v*0.10;
+    res.textContent=fmt(r);
+    det.textContent='Reserva de 10% de '+fmt(v)+'. Digite esse valor na página do Mercado Pago.';
+  }
+  inp.addEventListener('input',calc);
 })();
 </script>
 </body>
