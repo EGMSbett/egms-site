@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://egmsbett.github.io/egms-site/sitemap.xml
