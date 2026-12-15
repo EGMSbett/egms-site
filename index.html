@@ -1044,10 +1044,11 @@ var dogs = [
    rows:[["Raça","Brazilian Bull"],["Cor","Fulvo"],["Nascimento","20/07/2022"],["Pai","El Guapo NRK Olympus Bull Kennel"],["Mãe","Aya Dani Bull Kennel"],["Papel no canil","Matriz — mãe de Scarface, Magnitsky e Gamora; avó materna da Baronesa, do Ozze e do Apollo"],["Registro","IBC Pedex e AIC"]],
    pedigree:"https://ibcpedex.com/pedigree/PPFRPWHB"},
   {name:"Esmeralda",
+   treeIBC:{pai:"Braddock Mota MTK",mae:"Nala Carolpitkennel",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"Zeus II Mota Kennel",avoMaterna:"Kirambola Carolpitkennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Odin II Dani Bull Kennel","Beck Dragonpegobulls","Johnny Depp Mataragia Monster Kennel","Gama Bull Morena"],coi:"3,83%",note:'Genealogia conforme os registros dos pais no IBC Pedex (International Breed Certificate). A Esmeralda ainda não tem página própria no IBC Pedex; o COI de 3,83% é o da ninhada Braddock × Nala, da análise genética IBC da irmã de ninhada <a href="https://ibcpedex.com/pedigree/PPEG2HOS" target="_blank" rel="noopener">Mandara Rene Arte Bull Kennel</a>. Pedigrees IBC: <a href="https://ibcpedex.com/pedigree/PPG2ADQE" target="_blank" rel="noopener">pai, Braddock Mota MTK</a> · <a href="https://ibcpedex.com/pedigree/PP6A7FZN" target="_blank" rel="noopener">mãe, Nala Carolpitkennel</a>.'},
    tree:{pai:"Braddock Mota MTK",mae:"Nala Carolpitkennel",avoPaterno:"Venom Dinucci Bull Kennel",avoPaterna:"Pantera of Mota Dinucci Bull Kennel",avoMaterno:"Zeus II Mota Kennel",avoMaterna:"Kirambola Carolpitkennel",bisavos:["Bearzilla Monster World","Scarlate Guardião Noram","Bearzilla Monster World","Raika Dinucci Bull Kennel","Odin II Dani Bull Kennel","Beck Dragonpegobulls","Johnny Depp Mataragia Monster Kennel","Morena Gama Bull"]}, sex:"femea", badge:"Fêmea",
    photos:[["assets/asset-2362ede6ac4a.jpg","50% 28%"]],
    alt:"Esmeralda, Brazilian Bull chocolate merle do EGMS Bettas Kennel, de pelagem marrom e branca com coleira amarela",
-   rows:[["Raça","Brazilian Bull"],["Cor","Chocolate/Merle"],["Nascimento","14/04/2026"],["Pai","Braddock Mota MTK"],["Mãe","Nala Carolpitkennel"],["Registro","AIC"]]},
+   rows:[["Raça","Brazilian Bull"],["Cor","Chocolate/Merle"],["Nascimento","14/04/2026"],["Pai","Braddock Mota MTK"],["Mãe","Nala Carolpitkennel"],["Registro","AIC — pais registrados no IBC Pedex"]]},
   {name:"Baronesa EGMS",
    tree:{pai:"Horus Ota Pit Bull Kennel",mae:"Gamora EGMS Bettas Kennel",avoPaterno:"White Boy Lukinha Kennel",avoPaterna:"Athena Ota Pit Bull Kennel",avoMaterno:"Thanos Blessed Brasil Grandi Kennel",avoMaterna:"Jade CJS Kennel",bisavos:["Gios Raj of Mr Bull","Honda Lukinha Kennel","Revoada A.M Bulls","Kiara Ota Pit Bull Kennel","Thaurus Gorgonio's Kennel Bull","Granfina Dani Bull","El Guapo NRK Olympus Bull Kennel","Aya Dani Bull Kennel"]}, sex:"femea", badge:"Produção nossa", badgeClass:"prod",
    videos:[["baronesa-video-1","0:22"],["baronesa-video-2","0:11"],["baronesa-video-3","0:22"]],
@@ -1245,7 +1246,7 @@ function openTree(d, source){
   document.getElementById("tree-title").textContent = d.name;
   document.getElementById("tree-sub").textContent = isIBC ? "Árvore genealógica registrada no IBC Pedex" : "Árvore genealógica registrada na AIC";
   document.getElementById("tree-note").innerHTML = isIBC
-    ? 'Genealogia conforme o pedigree do cão no IBC Pedex (International Breed Certificate).' + (t.coi ? ' Consanguinidade (COI): ' + t.coi + '.' : '') + ' <a href="' + d.pedigree + '" target="_blank" rel="noopener">Ver o pedigree completo no IBC Pedex</a>.'
+    ? (t.note ? t.note : 'Genealogia conforme o pedigree do cão no IBC Pedex (International Breed Certificate).' + (t.coi ? ' Consanguinidade (COI): ' + t.coi + '.' : '') + ' <a href="' + d.pedigree + '" target="_blank" rel="noopener">Ver o pedigree completo no IBC Pedex</a>.')
     : 'Genealogia conforme a ficha do cão na AIC (Associação Intercontinental de Cinofilia). Posições sem nome são as que a AIC não exibe na árvore. Para o documento oficial, chame no WhatsApp.';
   document.getElementById("ped-tree").innerHTML =
     pedNode("Cão", d.name, "self", emptyLabel) +
