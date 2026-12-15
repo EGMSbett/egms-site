@@ -324,6 +324,9 @@ footer a{color:var(--gold2)}
 .lightbox{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.96);display:none;flex-direction:column;align-items:center;justify-content:center;padding:18px}
 .lightbox.open{display:flex}
 .lightbox img{max-width:96vw;max-height:82vh;object-fit:contain;border-radius:12px;border:1px solid var(--line)}
+.lightbox video{max-width:96vw;max-height:82vh;border-radius:12px;border:1px solid var(--line);background:#000}
+.dog-photo>img{cursor:zoom-in}
+.zoom-hint{position:absolute;left:10px;bottom:10px;z-index:3;background:rgba(0,0,0,.62);border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:5px 10px;font-size:.78rem;font-weight:700;letter-spacing:.03em;pointer-events:none}
 .lightbox-cap{color:var(--cream);text-align:center;margin-top:14px;font-size:.98rem;max-width:42rem}
 .lightbox-count{color:var(--muted);font-size:.85rem;margin-top:4px}
 .lightbox-btn{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(0,0,0,.55);color:var(--gold2);font-size:1.5rem;line-height:1;display:grid;place-items:center;cursor:pointer}
@@ -606,7 +609,7 @@ footer a{color:var(--gold2)}
   <div class="wrap">
     <div class="sec-head">
       <h2>Nossos <span class="gold">cães</span></h2>
-      <p>Conheça os cães do canil nas fotos e nos vídeos reais. Toque nas miniaturas para ver mais fotos de cada um — as com o botão dourado são vídeos, é só tocar para assistir. Confira pai e mãe de cada cão no cartão e abra a árvore genealógica completa — do IBC Pedex ou da AIC — ou chame no WhatsApp para saber sobre disponibilidade e próximas ninhadas.</p>
+      <p>Conheça os cães do canil nas fotos e nos vídeos reais. Toque nas miniaturas para ver mais fotos de cada um e toque na foto ou no vídeo grande para abrir em tela cheia — as miniaturas com o botão dourado são vídeos. Confira pai e mãe de cada cão no cartão e abra a árvore genealógica completa — do IBC Pedex ou da AIC — ou chame no WhatsApp para saber sobre disponibilidade e próximas ninhadas.</p>
     </div>
 
     <div class="filters" role="group" aria-label="Filtrar cães por sexo">
@@ -783,7 +786,8 @@ footer a{color:var(--gold2)}
       <p>Registros dos cães do EGMS Bettas Kennel: estrutura, cabeça e presença, do jeito que a gente seleciona. Toque em uma foto para ver em tela grande. Para conhecer cada cão pelo nome, veja <a href="#caes" style="color:var(--gold2);font-weight:700">Nossos cães</a>.</p>
     </div>
     <div class="gallery-grid">
-            <figure class="arte"><img src="assets/asset-8504b421f01a.jpg" alt="Arte do EGMS Bettas Kennel: Elias com o plantel do canil" loading="lazy"></figure>
+      <figure class="capa"><img src="assets/asset-44ad21eb83b1.jpg" alt="Capa do EGMS Bettas Kennel: logo dourada do canil sobre cinco cães sentados na grama" loading="lazy"></figure>
+      <figure class="arte"><img src="assets/asset-8504b421f01a.jpg" alt="Arte do EGMS Bettas Kennel: Elias com o plantel do canil" loading="lazy"></figure>
       <figure class="arte"><img src="assets/asset-9d7119a4b88e.jpg" alt="Arte do plantel do EGMS Bettas Kennel com sete cães" loading="lazy"></figure>
       <figure class="arte"><img src="assets/asset-2a0bc4a578a8.jpg" alt="Arte do plantel do EGMS Bettas Kennel com cinco cães" loading="lazy"></figure>
       <figure class="arte"><img src="assets/asset-a9ba28929a01.jpg" alt="Arte da Gamora, matriz do EGMS Bettas Kennel" loading="lazy"></figure>
@@ -1239,6 +1243,13 @@ dogs.forEach(function(d){
             poster:"assets/videos/" + v[0] + "-poster.jpg", dur:v[1]};
   });
   var media = d.videosFirst ? videoItems.concat(photoItems) : photoItems.concat(videoItems);
+  var lbItems = media.map(function(m){
+    return m.type === "photo"
+      ? {type:"photo", src:m.src, alt:d.alt, caption:d.name}
+      : {type:"video", src:m.src, poster:m.poster, caption:d.name + " — vídeo (" + m.dur + ")"};
+  });
+  var curMedia = 0;
+  function openLB(i){ if (window.__openLB) window.__openLB(lbItems, i); }
   var html = "";
   if (media.length) {
     html += '<div class="dog-photo"></div>';
@@ -1281,18 +1292,24 @@ dogs.forEach(function(d){
   function showMedia(i, autoplay){
     var m = media[i];
     if (!stage || !m) return;
+    curMedia = i;
     if (m.type === "photo") {
-      stage.innerHTML = '<img src="' + m.src + '" alt="' + d.alt + '" style="object-position:' + m.pos + '">';
+      stage.innerHTML = '<img src="' + m.src + '" alt="' + d.alt + '" style="object-position:' + m.pos + '">' +
+        '<span class="zoom-hint">Tela grande</span>';
     } else if (autoplay) {
       playVideoIn(stage, m.src, m.poster, "Vídeo de " + d.name);
     } else {
       stage.innerHTML = '<img src="' + m.poster + '" alt="' + d.alt + '">' +
-        '<button type="button" class="play-overlay" aria-label="Assistir ao vídeo de ' + d.name + ' (' + m.dur + ')"><span class="play-circle" aria-hidden="true"></span></button>' +
+        '<button type="button" class="play-overlay" aria-label="Assistir ao vídeo de ' + d.name + ' em tela grande (' + m.dur + ')"><span class="play-circle" aria-hidden="true"></span></button>' +
+        '<span class="zoom-hint">Tela grande</span>' +
         '<span class="dur">' + m.dur + '</span>';
-      stage.querySelector(".play-overlay").addEventListener("click", function(){
-        playVideoIn(stage, m.src, m.poster, "Vídeo de " + d.name);
-      });
     }
+  }
+  if (stage) {
+    stage.addEventListener("click", function(e){
+      if (e.target.closest("video")) return;
+      openLB(curMedia);
+    });
   }
   if (media.length) showMedia(0, false);
   card.querySelectorAll(".thumbs button").forEach(function(btn){
@@ -1300,7 +1317,8 @@ dogs.forEach(function(d){
       card.querySelectorAll(".thumbs button").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
       btn.setAttribute("aria-pressed","true");
       var i = Number(btn.dataset.i);
-      showMedia(i, media[i].type === "video");
+      showMedia(i, false);
+      if (media[i].type === "video") openLB(i);
     });
   });
   grid.appendChild(card);
@@ -1583,30 +1601,58 @@ document.getElementById("contract-download").addEventListener("click", function(
 });
 </script>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto em tela grande">
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ou vídeo em tela grande">
   <button type="button" class="lightbox-btn lightbox-close" id="lbClose" aria-label="Fechar">✕</button>
-  <button type="button" class="lightbox-btn lightbox-prev" id="lbPrev" aria-label="Foto anterior">‹</button>
+  <button type="button" class="lightbox-btn lightbox-prev" id="lbPrev" aria-label="Anterior">‹</button>
   <img id="lbImg" src="" alt="">
+  <video id="lbVideo" controls playsinline preload="auto" style="display:none"></video>
   <div class="lightbox-cap" id="lbCap"></div>
   <div class="lightbox-count" id="lbCount"></div>
-  <button type="button" class="lightbox-btn lightbox-next" id="lbNext" aria-label="Próxima foto">›</button>
+  <button type="button" class="lightbox-btn lightbox-next" id="lbNext" aria-label="Próximo">›</button>
 </div>
 <script>
 (function(){
-  var imgs=[].slice.call(document.querySelectorAll('.gallery-grid figure img'));
-  if(!imgs.length) return;
   var lb=document.getElementById('lightbox'), img=document.getElementById('lbImg'),
-      cap=document.getElementById('lbCap'), count=document.getElementById('lbCount'), idx=0;
+      vid=document.getElementById('lbVideo'),
+      cap=document.getElementById('lbCap'), count=document.getElementById('lbCount'),
+      items=[], idx=0;
+  function stopVideo(){ try{ vid.pause(); }catch(e){} vid.removeAttribute('src'); vid.load(); }
   function show(i){
-    idx=(i+imgs.length)%imgs.length;
-    img.src=imgs[idx].src; img.alt=imgs[idx].alt||'';
-    cap.textContent=imgs[idx].alt||'';
-    count.textContent=(idx+1)+' / '+imgs.length;
-    [idx+1,idx-1].forEach(function(n){ var p=new Image(); p.src=imgs[(n+imgs.length)%imgs.length].src; });
+    if(!items.length) return;
+    idx=(i+items.length)%items.length;
+    var it=items[idx];
+    if(it.type==='video'){
+      img.style.display='none'; img.src='';
+      vid.style.display='block';
+      vid.poster=it.poster||'';
+      vid.src=it.src;
+      vid.setAttribute('aria-label', it.caption||'Vídeo em tela grande');
+      var p=vid.play(); if(p&&p.catch) p.catch(function(){});
+    } else {
+      stopVideo(); vid.style.display='none';
+      img.style.display='block';
+      img.src=it.src; img.alt=it.alt||'';
+      [idx+1,idx-1].forEach(function(n){
+        var nx=items[(n+items.length)%items.length];
+        if(nx.type!=='video'){ var pre=new Image(); pre.src=nx.src; }
+      });
+    }
+    cap.textContent=it.caption||'';
+    count.textContent=(idx+1)+' / '+items.length;
   }
-  function open(i){ show(i); lb.classList.add('open'); document.body.style.overflow='hidden'; }
-  function close(){ lb.classList.remove('open'); document.body.style.overflow=''; img.src=''; }
-  imgs.forEach(function(el,i){ el.addEventListener('click',function(){ open(i); }); });
+  function open(list,start){
+    if(!list||!list.length) return;
+    items=list; show(start||0);
+    lb.classList.add('open'); document.body.style.overflow='hidden';
+  }
+  function close(){
+    lb.classList.remove('open'); document.body.style.overflow='';
+    stopVideo(); vid.style.display='none'; img.src='';
+  }
+  window.__openLB=open;
+  var gimgs=[].slice.call(document.querySelectorAll('.gallery-grid figure img'));
+  var gitems=gimgs.map(function(el){ return {type:'photo',src:el.src,alt:el.alt||'',caption:el.alt||''}; });
+  gimgs.forEach(function(el,i){ el.addEventListener('click',function(){ open(gitems,i); }); });
   document.getElementById('lbClose').addEventListener('click',close);
   document.getElementById('lbPrev').addEventListener('click',function(e){ e.stopPropagation(); show(idx-1); });
   document.getElementById('lbNext').addEventListener('click',function(e){ e.stopPropagation(); show(idx+1); });
@@ -1614,6 +1660,7 @@ document.getElementById("contract-download").addEventListener("click", function(
   document.addEventListener('keydown',function(e){
     if(!lb.classList.contains('open')) return;
     if(e.key==='Escape') close();
+    if(document.activeElement===vid) return;
     if(e.key==='ArrowLeft') show(idx-1);
     if(e.key==='ArrowRight') show(idx+1);
   });
@@ -1621,6 +1668,7 @@ document.getElementById("contract-download").addEventListener("click", function(
   lb.addEventListener('touchstart',function(e){ x0=e.changedTouches[0].clientX; },{passive:true});
   lb.addEventListener('touchend',function(e){
     if(x0===null) return;
+    if(items[idx]&&items[idx].type==='video'){ x0=null; return; }
     var dx=e.changedTouches[0].clientX-x0;
     if(Math.abs(dx)>40) show(dx<0?idx+1:idx-1);
     x0=null;
