@@ -166,6 +166,7 @@ section{padding:76px 0}
   background:radial-gradient(420px 260px at 50% 30%,#241a0e,var(--bg2) 75%);color:var(--muted);font-weight:700;
   letter-spacing:.1em;text-transform:uppercase;font-size:.85rem;text-align:center;padding:20px}
 .dog-soon .swatch{width:120px}
+.dog-soon img{width:58%;max-width:230px;height:auto;mix-blend-mode:screen}
 .thumbs{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px 0}
 .thumbs button{padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;cursor:pointer;background:none;width:52px;height:52px;flex:none}
 .thumbs button img{width:100%;height:100%;object-fit:cover}
@@ -275,6 +276,18 @@ section{padding:76px 0}
 .faq details[open ] summary::after{content:"–"}
 .faq .a{padding:0 22px 20px;color:var(--muted)}
 .faq .a p{margin:0}
+.reviews{background:var(--bg2);border-block:1px solid var(--line)}
+.reviews-summary{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:28px}
+.reviews-score{font-family:Anton,sans-serif;font-size:3.2rem;line-height:1;color:var(--gold2)}
+.reviews-stars{color:var(--gold2);font-size:1.5rem;letter-spacing:.12em}
+.reviews-summary p{margin:0;color:var(--muted)}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px}
+.review .stars{color:var(--gold2);letter-spacing:.12em;margin-bottom:12px}
+.review blockquote{margin:0;color:var(--cream);font-size:1.05rem}
+.review figcaption{margin-top:16px;color:var(--muted);font-size:.92rem}
+.review figcaption b{color:var(--cream)}
+.reviews-cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
 .contact{background:radial-gradient(800px 420px at 50% 0%,#2a1f0d,var(--bg2) 65%);border-top:1px solid var(--line);text-align:center}
 .contact h2{font-size:clamp(2.4rem,6vw,4.2rem)}
 .contact p{color:var(--muted);max-width:36rem;margin:16px auto 30px;font-size:1.08rem}
@@ -350,12 +363,6 @@ footer a{color:var(--gold2)}
 .puppy-sex{position:absolute;left:10px;top:10px;background:rgba(201,162,39,.92);color:#111;border-radius:999px;padding:5px 12px;font-size:.82rem;font-weight:800;letter-spacing:.02em}
 .puppy-badge{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.72);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 12px;font-size:.82rem;font-weight:700;letter-spacing:.02em}
 @media(max-width:640px){.puppy-grid{grid-template-columns:1fr 1fr;gap:12px}}
-.waitlist{background:linear-gradient(180deg,#241a08,var(--bg2));border:1px solid var(--gold);border-radius:20px;padding:28px;margin-top:22px;text-align:center}
-.waitlist h3{font-size:1.5rem;margin:0 0 8px}
-.waitlist p{color:var(--muted);margin:0 auto 18px;max-width:42rem}
-.waitlist .wait-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-.waitlist .wait-note{margin:16px auto 0;font-size:.9rem;max-width:40rem}
-@media(max-width:640px){.waitlist{padding:22px 18px}.waitlist .wait-actions .btn{width:100%;justify-content:center}}
 
 .lightbox{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.96);display:none;flex-direction:column;align-items:center;justify-content:center;padding:18px}
 .lightbox.open{display:flex}
@@ -767,10 +774,10 @@ footer a{color:var(--gold2)}
   </div>
   <div class="wrap cruza-grid cruza-second">
     <div class="cruza-copy">
-      <span class="kicker">Produção nossa</span>
+      <span class="kicker">Produção em parceria</span>
       <h2>Horus <span class="x">×</span> Gamora <span class="gold">EGMS</span></h2>
       <div class="cruza-sub">A ninhada de 26/04/2025 — Baronesa, Ozze e Apollo</div>
-      <p>A <strong>Gamora</strong>, matriz do EGMS Bettas Kennel e filha de Thanos × Jade CJS, foi cruzada com <strong>Horus Ota Pit Bull Kennel</strong>. Três exemplares dessa ninhada estão no plantel do site: <strong>Baronesa EGMS</strong>, <strong>Ozze EGMS</strong> e <strong>Apollo EGMS</strong> — o Ozze e o Apollo em parceria com o Everson. Os vídeos da gestação e da ninhada mamando estão no cartão da Gamora.</p>
+      <p>A <strong>Gamora</strong>, matriz do EGMS Bettas Kennel e filha de Thanos × Jade CJS, foi cruzada com <strong>Horus Ota Pit Bull Kennel</strong>. Três exemplares dessa ninhada estão no plantel do site: <strong>Baronesa EGMS</strong>, <strong>Ozze EGMS</strong> e <strong>Apollo EGMS</strong> — os três em parceria com o Everson. Os vídeos da gestação e da ninhada mamando estão no cartão da Gamora.</p>
       <div class="cruza-ancestors" aria-label="Avós da ninhada Horus e Gamora">
         <span>Avós maternos: <b>Thanos</b> × <b>Jade CJS</b></span>
         <span>Avós paternos: <b>White Boy Lukinha</b> × <b>Athena Ota</b></span>
@@ -797,6 +804,21 @@ footer a{color:var(--gold2)}
     <figure class="cruza-art">
       <img src="assets/asset-09860d05c9dc.jpg" alt="Gamora EGMS, matriz mãe da Baronesa, do Ozze e do Apollo, em pé na grama com coleira e guia amarelas" loading="lazy">
     </figure>
+  </div>
+  <div class="wrap cruza-grid cruza-second">
+    <figure class="cruza-art">
+      <img src="assets/banner-thanos-jade.jpg" alt="Banner oficial da cruza Thanos x Jade CJS do EGMS Bettas Kennel" loading="lazy">
+    </figure>
+    <div class="cruza-copy">
+      <span class="kicker">Produção nossa</span>
+      <h2>Thanos <span class="x">×</span> Jade <span class="gold">CJS</span></h2>
+      <div class="cruza-sub">A ninhada de 16/12/2023 — Gamora e irmãos</div>
+      <p>A cruza <strong>Thanos Blessed Brasil Grandi Kennel × Jade CJS</strong> originou a ninhada de 16/12/2023, da qual a <strong>Gamora</strong> é a matriz que segue no plantel do canil, mãe da Baronesa, do Ozze e do Apollo. Os irmãos da ninhada estão nos cartões em Nossos cães, com o pedigree de cada um.</p>
+      <div class="hero-cta">
+        <a class="btn wa" href="https://wa.me/5517988109223?text=Ol%C3%A1!%20Vi%20a%20cruza%20Thanos%20x%20Jade%20CJS%20no%20site%20do%20EGMS%20Bettas%20Kennel%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Perguntar sobre essa cruza</a>
+        <a class="btn ghost" href="#caes">Ver Gamora e os irmãos</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -858,15 +880,9 @@ footer a{color:var(--gold2)}
       <figure><img src="assets/asset-5f13d21eebe5.jpg" alt="Filhote merle da produção do canil comendo ração em tigela de metal" loading="lazy"></figure>
       <figure><img src="assets/asset-cce440b8033b.jpg" alt="Filhote merle claro da produção do canil comendo em tigela amarela sobre grama sintética" loading="lazy"></figure>
     </div>
-    <div class="waitlist" id="lista-proxima-ninhada">
-      <h3>Lista de aviso da <span class="gold">próxima ninhada</span></h3>
-      <p>Os filhotes das fotos acima não estão disponíveis. Se você quer um filhote do EGMS Bettas Kennel, entre na lista de aviso: quando a próxima ninhada abrir para reserva, o canil chama primeiro quem está na lista. Toque no que você procura — a mensagem já vai pronta, é só completar seu nome e sua cidade.</p>
-      <div class="wait-actions">
-        <a class="btn wa" data-waitlist="femea" href="https://wa.me/5517988109223?text=Ol%C3%A1!%20Vi%20a%20Galeria%20de%20filhotes%20no%20site%20do%20EGMS%20Bettas%20Kennel%20e%20quero%20entrar%20na%20lista%20de%20aviso%20da%20pr%C3%B3xima%20ninhada.%20Procuro%3A%20F%C3%8AMEA.%20Meu%20nome%20%C3%A9%20___%20e%20sou%20de%20___%20(cidade%2FUF).%20Pode%20me%20avisar%20quando%20abrir%20a%20reserva%3F" target="_blank" rel="noopener">Quero fêmea</a>
-        <a class="btn wa" data-waitlist="macho" href="https://wa.me/5517988109223?text=Ol%C3%A1!%20Vi%20a%20Galeria%20de%20filhotes%20no%20site%20do%20EGMS%20Bettas%20Kennel%20e%20quero%20entrar%20na%20lista%20de%20aviso%20da%20pr%C3%B3xima%20ninhada.%20Procuro%3A%20MACHO.%20Meu%20nome%20%C3%A9%20___%20e%20sou%20de%20___%20(cidade%2FUF).%20Pode%20me%20avisar%20quando%20abrir%20a%20reserva%3F" target="_blank" rel="noopener">Quero macho</a>
-        <a class="btn ghost" data-waitlist="tanto-faz" href="https://wa.me/5517988109223?text=Ol%C3%A1!%20Vi%20a%20Galeria%20de%20filhotes%20no%20site%20do%20EGMS%20Bettas%20Kennel%20e%20quero%20entrar%20na%20lista%20de%20aviso%20da%20pr%C3%B3xima%20ninhada.%20Procuro%3A%20tanto%20faz%20macho%20ou%20f%C3%AAmea.%20Meu%20nome%20%C3%A9%20___%20e%20sou%20de%20___%20(cidade%2FUF).%20Pode%20me%20avisar%20quando%20abrir%20a%20reserva%3F" target="_blank" rel="noopener">Tanto faz</a>
-      </div>
-      <p class="wait-note">Entrar na lista não garante filhote nem preço: valores e disponibilidade são confirmados pelo canil no anúncio da ninhada. A reserva continua sendo de 10% do valor do filhote, e a ordem de escolha segue a ordem do pagamento da reserva — a primeira escolha é do canil.</p>
+    <div class="prod-cta">
+      <a class="btn wa" href="https://wa.me/5517988109223?text=Ol%C3%A1!%20Vi%20a%20produ%C3%A7%C3%A3o%20do%20EGMS%20Bettas%20Kennel%20no%20site%20e%20quero%20saber%20sobre%20os%20filhotes." target="_blank" rel="noopener">Perguntar sobre os filhotes</a>
+      <p>Receba fotos e vídeos reais das ninhadas e confira o pedigree dos pais antes de reservar.</p>
     </div>
   </div>
 </section>
@@ -1171,12 +1187,39 @@ footer a{color:var(--gold2)}
   </div>
 </section>
 
+<section class="reviews" id="avaliacoes">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>O que dizem <span class="gold">no Google</span></h2>
+      <p>Avaliações reais de quem já conheceu o trabalho do EGMS Bettas Kennel, em Catanduva-SP.</p>
+    </div>
+    <div class="reviews-summary">
+      <span class="reviews-score">5,0</span>
+      <span>
+        <span class="reviews-stars" aria-label="5 de 5 estrelas">★★★★★</span>
+        <p>8 avaliações no Google</p>
+      </span>
+    </div>
+    <div class="reviews-grid">
+      <figure class="review">
+        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <blockquote>“Ótimo preço. Me tirou todas às dúvidas, ótimo filhote bem cuidado, com atestado de saúde, pedigree. Recomendo sem medo.”</blockquote>
+        <figcaption><b>Tatiana Oliveira</b> · avaliação no Google</figcaption>
+      </figure>
+    </div>
+    <div class="reviews-cta">
+      <a class="btn" href="https://share.google/x4v1jiXJTtkuoX9y5" target="_blank" rel="noopener">Ver todas no Google</a>
+      <a class="btn ghost" href="https://g.page/r/CWsynTxKsb_kEBM/review" target="_blank" rel="noopener">★ Avalie-nos no Google</a>
+    </div>
+  </div>
+</section>
+
 <section class="contact" id="contato">
   <div class="wrap">
     <img class="footer-logo" src="assets/asset-eccfd3a51260.jpg" alt="Logo oficial do EGMS Bettas Kennel" loading="lazy">
     <h2>Pronto para conhecer<br><span class="gold">seu próximo Bull?</span></h2>
     <p>Chame no WhatsApp, peça fotos e vídeos da ninhada e confira o pedigree. Atendimento direto com o canil, em Catanduva-SP.</p>
-    <p style="margin:-12px auto 22px;color:var(--gold);font-weight:700">★ 5,0 no Google · 4 avaliações</p>
+    <p style="margin:-12px auto 22px;color:var(--gold);font-weight:700">★ 5,0 no Google · 8 avaliações</p>
     <div class="contact-cta">
       <a class="btn wa" href="https://wa.me/5517988109223?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20EGMS%20Bettas%20Kennel%20e%20quero%20saber%20sobre%20os%20filhotes." target="_blank" rel="noopener">WhatsApp (17) 98810-9223</a>
       <a class="btn ghost" href="https://g.page/r/CWsynTxKsb_kEBM/review" target="_blank" rel="noopener">★ Avalie-nos no Google</a>
@@ -1251,27 +1294,31 @@ var dogs = [
    videos:[["esmeralda-video-1","0:43"],["esmeralda-video-2","0:04"]],
    photos:[["assets/asset-2362ede6ac4a.jpg","50% 28%"]],
    alt:"Esmeralda, Brazilian Bull chocolate merle do EGMS Bettas Kennel, de pelagem marrom e branca com coleira amarela",
-   rows:[["Raça","Brazilian Bull"],["Cor","Chocolate/Merle"],["Nascimento","14/04/2026"],["Pai","Braddock Mota MTK"],["Mãe","Nala Carolpitkennel"],["Registro","AIC — pais registrados no IBC Pedex"]]},
+   rows:[["Raça","Brazilian Bull"],["Cor","Chocolate/Merle"],["Nascimento","14/04/2026"],["Pai","Braddock Mota MTK"],["Mãe","Nala Carolpitkennel"],["Registro","AIC — pais registrados no IBC Pedex"]],
+   pedigreeAIC:"https://www.aic.net.br/animais/3031507b-f474-4d79-bd4b-77f21602a45f"},
   {name:"Baronesa EGMS",
    treeIBC:{pai:"Horus Ota Pit Bull Kennel",mae:"Gamora EGMS Bettas Kennel",avoPaterno:"Lukinha Kennel White Boy",avoPaterna:"Athena Ota Pit Bull Kennel",avoMaterno:"Blessed Brasil Grandi Kennel Thanos",avoMaterna:"CJS Kennel Jade",bisavos:["Gios Raj of Mr. Bull","Lukinha Kennel Honda","Revoada A.M Bulls","Kiara Ota Pit Bull Kennel","Gorgonio's Kennel Bull Thaurus","Granfina Dani Bull","El Guapo NRK Olympus Bull Kennel","Aya Dani Bull Kennel"],coi:"0,91%",note:'Genealogia conforme os registros dos pais no IBC Pedex (International Breed Certificate). O COI de 0,91% é o da ninhada Horus × Gamora de 26/04/2025, da análise genética IBC da irmã de ninhada <a href="https://ibcpedex.com/en/pedigrees/PP9ZJJAJ" target="_blank" rel="noopener">Nala II EGMS Bettas Kennel</a>. Pedigrees IBC: <a href="https://ibcpedex.com/en/pedigrees/PPC20LS3" target="_blank" rel="noopener">pai, Horus Ota Pit Bull Kennel</a> · <a href="https://ibcpedex.com/en/pedigrees/PPYCIAZI" target="_blank" rel="noopener">mãe, Gamora EGMS Bettas Kennel</a>.'},
-   tree:{pai:"Horus Ota Pit Bull Kennel",mae:"Gamora EGMS Bettas Kennel",avoPaterno:"White Boy Lukinha Kennel",avoPaterna:"Athena Ota Pit Bull Kennel",avoMaterno:"Thanos Blessed Brasil Grandi Kennel",avoMaterna:"Jade CJS Kennel",bisavos:["Gios Raj of Mr Bull","Honda Lukinha Kennel","Revoada A.M Bulls","Kiara Ota Pit Bull Kennel","Thaurus Gorgonio's Kennel Bull","Granfina Dani Bull","El Guapo NRK Olympus Bull Kennel","Aya Dani Bull Kennel"]}, sex:"femea", badge:"Produção nossa", badgeClass:"prod",
+   tree:{pai:"Horus Ota Pit Bull Kennel",mae:"Gamora EGMS Bettas Kennel",avoPaterno:"White Boy Lukinha Kennel",avoPaterna:"Athena Ota Pit Bull Kennel",avoMaterno:"Thanos Blessed Brasil Grandi Kennel",avoMaterna:"Jade CJS Kennel",bisavos:["Gios Raj of Mr Bull","Honda Lukinha Kennel","Revoada A.M Bulls","Kiara Ota Pit Bull Kennel","Thaurus Gorgonio's Kennel Bull","Granfina Dani Bull","El Guapo NRK Olympus Bull Kennel","Aya Dani Bull Kennel"]}, sex:"femea", badge:"Produção em parceria", badgeClass:"prod",
    videos:[["baronesa-video-1","0:22"],["baronesa-video-2","0:11"],["baronesa-video-3","0:22"],["baronesa-video-4","0:27"]],
    photos:[["assets/asset-a3bb6b12ed9f.jpg","50% 32%"],["assets/asset-1d271e07f3f3.jpg","50% 28%"],["assets/asset-587dd9a0274b.jpg","50% 28%"],["assets/baronesa-6.jpg","50% 35%"],["assets/baronesa-7.jpg","50% 30%"],["assets/baronesa-8.jpg","50% 35%"]],
    alt:"Baronesa EGMS, produção do EGMS Bettas Kennel, de pelagem merle com peito branco",
-   rows:[["Raça","Brazilian Bull"],["Cor","Tricolor Azul/Merle"],["Nascimento","26/04/2025"],["Pai","Horus Ota Pit Bull Kennel"],["Mãe","Gamora EGMS Bettas Kennel"],["Papel no canil","Produção nossa, em parceria com Everson — irmã do Ozze e do Apollo"],["Registro","AIC — pais registrados no IBC Pedex"]]},
+   rows:[["Raça","Brazilian Bull"],["Cor","Tricolor Azul/Merle"],["Nascimento","26/04/2025"],["Pai","Horus Ota Pit Bull Kennel"],["Mãe","Gamora EGMS Bettas Kennel"],["Papel no canil","Produção em parceria com Everson — irmã do Ozze e do Apollo"],["Registro","AIC — pais registrados no IBC Pedex"]],
+   pedigreeAIC:"https://www.aic.net.br/animais/cfa71ee7-1622-4c35-b620-4a310a1d867e"},
   {name:"Ozze EGMS",
    treeIBC:{pai:"Horus Ota Pit Bull Kennel",mae:"Gamora EGMS Bettas Kennel",avoPaterno:"Lukinha Kennel White Boy",avoPaterna:"Athena Ota Pit Bull Kennel",avoMaterno:"Blessed Brasil Grandi Kennel Thanos",avoMaterna:"CJS Kennel Jade",bisavos:["Gios Raj of Mr. Bull","Lukinha Kennel Honda","Revoada A.M Bulls","Kiara Ota Pit Bull Kennel","Gorgonio's Kennel Bull Thaurus","Granfina Dani Bull","El Guapo NRK Olympus Bull Kennel","Aya Dani Bull Kennel"],coi:"0,91%",note:'Genealogia conforme os registros dos pais no IBC Pedex (International Breed Certificate). O COI de 0,91% é o da ninhada Horus × Gamora de 26/04/2025, da análise genética IBC da irmã de ninhada <a href="https://ibcpedex.com/en/pedigrees/PP9ZJJAJ" target="_blank" rel="noopener">Nala II EGMS Bettas Kennel</a>. Pedigrees IBC: <a href="https://ibcpedex.com/en/pedigrees/PPC20LS3" target="_blank" rel="noopener">pai, Horus Ota Pit Bull Kennel</a> · <a href="https://ibcpedex.com/en/pedigrees/PPYCIAZI" target="_blank" rel="noopener">mãe, Gamora EGMS Bettas Kennel</a>.'},
-   tree:{pai:"Horus Ota Pit Bull Kennel",mae:"Gamora EGMS Bettas Kennel",avoPaterno:"White Boy Lukinha Kennel",avoPaterna:"Athena Ota Pit Bull Kennel",avoMaterno:"Thanos Blessed Brasil Grandi Kennel",avoMaterna:"Jade CJS Kennel",bisavos:["Gios Raj of Mr Bull","Honda Lukinha Kennel","Revoada A.M Bulls","Kiara Ota Pit Bull Kennel","Thaurus Gorgonio's Kennel Bull","Granfina Dani Bull","El Guapo NRK Olympus Bull Kennel","Aya Dani Bull Kennel"]}, sex:"macho", badge:"Produção nossa", badgeClass:"prod",
+   tree:{pai:"Horus Ota Pit Bull Kennel",mae:"Gamora EGMS Bettas Kennel",avoPaterno:"White Boy Lukinha Kennel",avoPaterna:"Athena Ota Pit Bull Kennel",avoMaterno:"Thanos Blessed Brasil Grandi Kennel",avoMaterna:"Jade CJS Kennel",bisavos:["Gios Raj of Mr Bull","Honda Lukinha Kennel","Revoada A.M Bulls","Kiara Ota Pit Bull Kennel","Thaurus Gorgonio's Kennel Bull","Granfina Dani Bull","El Guapo NRK Olympus Bull Kennel","Aya Dani Bull Kennel"]}, sex:"macho", badge:"Produção em parceria", badgeClass:"prod",
    photos:[["assets/asset-33c1676ef71a.jpg","50% 30%"]],
    alt:"Ozze EGMS, produção do EGMS Bettas Kennel em parceria com Everson, de pelagem merle azul e branca e um olho azul",
-   rows:[["Raça","Brazilian Bull"],["Cor","Merle Azul e Branco"],["Nascimento","26/04/2025"],["Pai","Horus Ota Pit Bull Kennel"],["Mãe","Gamora EGMS Bettas Kennel"],["Papel no canil","Produção nossa, em parceria com Everson — irmão da Baronesa EGMS e do Apollo"],["Registro","AIC — pais registrados no IBC Pedex"]]},
+   rows:[["Raça","Brazilian Bull"],["Cor","Merle Azul e Branco"],["Nascimento","26/04/2025"],["Pai","Horus Ota Pit Bull Kennel"],["Mãe","Gamora EGMS Bettas Kennel"],["Papel no canil","Produção em parceria com Everson — irmão da Baronesa EGMS e do Apollo"],["Registro","AIC — pais registrados no IBC Pedex"]],
+   pedigreeAIC:"https://www.aic.net.br/animais/f459e40c-a8a4-450f-af02-a15858ed279a"},
   {name:"Apollo EGMS",
    treeIBC:{pai:"Horus Ota Pit Bull Kennel",mae:"Gamora EGMS Bettas Kennel",avoPaterno:"Lukinha Kennel White Boy",avoPaterna:"Athena Ota Pit Bull Kennel",avoMaterno:"Blessed Brasil Grandi Kennel Thanos",avoMaterna:"CJS Kennel Jade",bisavos:["Gios Raj of Mr. Bull","Lukinha Kennel Honda","Revoada A.M Bulls","Kiara Ota Pit Bull Kennel","Gorgonio's Kennel Bull Thaurus","Granfina Dani Bull","El Guapo NRK Olympus Bull Kennel","Aya Dani Bull Kennel"],coi:"0,91%",note:'Genealogia conforme os registros dos pais no IBC Pedex (International Breed Certificate). O COI de 0,91% é o da ninhada Horus × Gamora de 26/04/2025, da análise genética IBC da irmã de ninhada <a href="https://ibcpedex.com/en/pedigrees/PP9ZJJAJ" target="_blank" rel="noopener">Nala II EGMS Bettas Kennel</a>. Pedigrees IBC: <a href="https://ibcpedex.com/en/pedigrees/PPC20LS3" target="_blank" rel="noopener">pai, Horus Ota Pit Bull Kennel</a> · <a href="https://ibcpedex.com/en/pedigrees/PPYCIAZI" target="_blank" rel="noopener">mãe, Gamora EGMS Bettas Kennel</a>.'},
-   tree:{pai:"Horus Ota Pit Bull Kennel",mae:"Gamora EGMS Bettas Kennel",avoPaterno:"White Boy Lukinha Kennel",avoPaterna:"Athena Ota Pit Bull Kennel",avoMaterno:"Thanos Blessed Brasil Grandi Kennel",avoMaterna:"Jade CJS Kennel",bisavos:["Gios Raj of Mr Bull","Honda Lukinha Kennel","Revoada A.M Bulls","Kiara Ota Pit Bull Kennel","Thaurus Gorgonio's Kennel Bull","Granfina Dani Bull","El Guapo NRK Olympus Bull Kennel","Aya Dani Bull Kennel"]}, sex:"macho", badge:"Produção nossa", badgeClass:"prod",
+   tree:{pai:"Horus Ota Pit Bull Kennel",mae:"Gamora EGMS Bettas Kennel",avoPaterno:"White Boy Lukinha Kennel",avoPaterna:"Athena Ota Pit Bull Kennel",avoMaterno:"Thanos Blessed Brasil Grandi Kennel",avoMaterna:"Jade CJS Kennel",bisavos:["Gios Raj of Mr Bull","Honda Lukinha Kennel","Revoada A.M Bulls","Kiara Ota Pit Bull Kennel","Thaurus Gorgonio's Kennel Bull","Granfina Dani Bull","El Guapo NRK Olympus Bull Kennel","Aya Dani Bull Kennel"]}, sex:"macho", badge:"Produção em parceria", badgeClass:"prod",
    videos:[["apollo-video-1","0:05"]],
    photos:[["assets/asset-75018a9f070c.jpg","50% 30%"],["assets/asset-3f6f920ba98b.jpg","50% 35%"]],
    alt:"Apollo EGMS, produção do EGMS Bettas Kennel, de pelagem merle chocolate e branca em pé na grama",
-   rows:[["Raça","Brazilian Bull"],["Cor","Merle Chocolate e Branco"],["Nascimento","26/04/2025"],["Pai","Horus Ota Pit Bull Kennel"],["Mãe","Gamora EGMS Bettas Kennel"],["Papel no canil","Produção nossa, em parceria com Everson — irmão da Baronesa EGMS e do Ozze"],["Registro","AIC — pais registrados no IBC Pedex"]]},
+   rows:[["Raça","Brazilian Bull"],["Cor","Merle Chocolate e Branco"],["Nascimento","26/04/2025"],["Pai","Horus Ota Pit Bull Kennel"],["Mãe","Gamora EGMS Bettas Kennel"],["Papel no canil","Produção em parceria com Everson — irmão da Baronesa EGMS e do Ozze"],["Registro","AIC — pais registrados no IBC Pedex"]],
+   pedigreeAIC:"https://www.aic.net.br/animais/715b45f5-c528-4f5e-b034-82f85c2a53eb"},
   {name:"Thanos",
    treeIBC:{pai:"Gorgonio's Kennel Bull Thaurus",mae:"Granfina Dani Bull",avoPaterno:"Macron Drogo San Bull Rio Ft. Fergas Bull",avoPaterna:"Owriany Acca da Realeza Pits Kennel",avoMaterno:"Tânus Maximus Jr of Mota Kennel Ferocious White",avoMaterna:"Zafira American Style",bisavos:["UNKB Camuflado","Locca Monster Bull","Big Iron BR Whest","Rebels Power Bulls Grace","Tânus Maximus Ferocious White","Ravena Beach Bull","Biggie Gang Bully Kennel","Ravena Canil R.C. Kennel"],coi:"0,37%"},
    tree:{pai:"Thaurus Gorgonio's Kennel Bull",mae:"Granfina Dani Bull",avoPaterno:"Macron Drogo San Bull Rio Ft. Fergas Bull",avoPaterna:"Owriany Acca da Realeza Pits Kennel",avoMaterno:"Tânus Maximus Jr of Mota K Ferocious",avoMaterna:"Zafira American Style",bisavos:["Camuflado UNKB","Locca Monster Bull","Big Iron Westh","Grace Rebels Power Bulls","Tânus Maximus Ferocious White","Ravena Beach Bull","Biggie Gang Bully Kennel","Ravena Canil R.C Kennel"]}, sex:"macho", badge:"Macho",
@@ -1281,12 +1328,13 @@ var dogs = [
    rows:[["Raça","Brazilian Bull"],["Cor","Chocolate"],["Nascimento","01/04/2022"],["Pai","Thaurus Gorgonio's Kennel Bull"],["Mãe","Granfina Dani Bull"],["Papel no canil","Pai da Gamora — avô materno da Baronesa, do Ozze e do Apollo"],["Registro","IBC Pedex e AIC"]],
    pedigree:"https://ibcpedex.com/en/pedigrees/PPNS465B"},
   {name:"Apolo Mota Kennel",
-   tree:{pai:"Tânus Maximus Jr of Mota K Ferocious",mae:"Dama of Piffer",avoPaterno:"Tânus Maximus Ferocious White",avoPaterna:"Ravena Beach Bull",avoMaterno:"Blade Runner of Piffer",avoMaterna:"",bisavos:["Hulk Ferocious White","Dalila Ferocious White","Killer Ferocious White","Marie Ferocious White","Superman Ourgangmedalha de Ouro","Morena of Piffer","",""]}, sex:"macho", badge:"Macho", photos:[],
+   tree:{pai:"Tânus Maximus Jr of Mota K Ferocious",mae:"Dama of Piffer",avoPaterno:"Tânus Maximus Ferocious White",avoPaterna:"Ravena Beach Bull",avoMaterno:"Blade Runner of Piffer",avoMaterna:"",bisavos:["Hulk Ferocious White","Dalila Ferocious White","Killer Ferocious White","Marie Ferocious White","Superman Ourgangmedalha de Ouro","Morena of Piffer","",""]}, sex:"macho", badge:"Macho", photos:[], noLogo:true,
    swatch:"linear-gradient(90deg,#17151a,#3a3642)",
-   rows:[["Raça","Pit Monster"],["Cor","Preto"],["Nascimento","05/05/2021"],["Pai","Tânus Maximus Jr Of Mota K Ferocious"],["Mãe","Dama Of Piffer"],["Papel no canil","Pai de Athena e Hanna (ninhada AIC de 19/11/2023)"],["Registro","AIC"]]},
+   rows:[["Raça","Pit Monster"],["Cor","Preto"],["Nascimento","05/05/2021"],["Pai","Tânus Maximus Jr Of Mota K Ferocious"],["Mãe","Dama Of Piffer"],["Papel no canil","Pai de Athena e Hanna (ninhada AIC de 19/11/2023)"],["Registro","AIC"]],
+   pedigreeAIC:"https://www.aic.net.br/animais/65876bbe-70ae-4f72-8163-11bffff24843"},
   {name:"Safyra Japa Monster Bull",
    treeIBC:{pai:"Red Devils Bull Bruxo",mae:"Black Angels Bullies Musa",avoPaterno:"Red Hunter Bulls Badass",avoPaterna:"Sunshine Monster Minas Bull",avoMaterno:"Lil Koda Laudislan",avoMaterna:"Payge Ferocious White",bisavos:["Monster World Bearzilla","Red Monster Cuba BR Westh","Turbo Red Monster Bull","Rayza Red Monster Bull","Monster Pit Redhunter Pirata","Brabobulls Ira Red","Tânus Maximus Ferocious White","Ferocious II Valkan"],coi:"6,73%"},
-   tree:{pai:"Bruxo Red Devils Bull",mae:"Musa Black Angels Bullies",avoPaterno:"Badass Redhunter Bulls",avoPaterna:"Minas Bull Monster Sunshine",avoMaterno:"Lil Koda Laudislan",avoMaterna:"Payge Ferocious White",bisavos:["Bearzilla Monster World","Cuba Red Monster Westh","Turbo Red Monster Bull","Rayza Red Monster Bull","Pirata Monster Pit Redhunter","Ira Red Brabobulls","Tânus Maximus Ferocious White","Valkan II Ferocious"]}, sex:"femea", badge:"Fêmea", photos:[],
+   tree:{pai:"Bruxo Red Devils Bull",mae:"Musa Black Angels Bullies",avoPaterno:"Badass Redhunter Bulls",avoPaterna:"Minas Bull Monster Sunshine",avoMaterno:"Lil Koda Laudislan",avoMaterna:"Payge Ferocious White",bisavos:["Bearzilla Monster World","Cuba Red Monster Westh","Turbo Red Monster Bull","Rayza Red Monster Bull","Pirata Monster Pit Redhunter","Ira Red Brabobulls","Tânus Maximus Ferocious White","Valkan II Ferocious"]}, sex:"femea", badge:"Fêmea", photos:[], noLogo:true,
    swatch:"linear-gradient(90deg,#8a4b2a 0 55%,#e8e2d9 55%)",
    rows:[["Raça","Pit Monster"],["Cor","Vermelho e branco"],["Nascimento","15/07/2021"],["Pai","Bruxo Red Devils Bull"],["Mãe","Musa Black Angels Bullies"],["Papel no canil","Mãe de Athena e Hanna (ninhada AIC de 19/11/2023)"],["Registro","IBC Pedex e AIC"]],
    pedigree:"https://ibcpedex.com/en/pedigrees/PP4RHBOR"},
@@ -1294,7 +1342,8 @@ var dogs = [
    tree:{pai:"Alcan Ferocious White",mae:"Akyra II Ferocious White",avoPaterno:"Zyrion PSD Monster Kennel",avoPaterna:"Luna IV Ferocious White",avoMaterno:"Bjorn Ironside Thr. B B Ventura",avoMaterna:"Kyara Mell Gray Ferocious White",bisavos:["Camuflado UNKB","Kayenna Red Devils Bull","Tânus Ferocious White","Hanna Tri Ferocious White","Ragnar Clã Cocaia","Shelby Clã Cocaia","Colthi Ferocious White of Nelo's Pit","Kyara II Ferocious White"]}, sex:"macho", badge:"Macho",
    photos:[["assets/asset-cd330b289f8e.jpg","50% 35%"],["assets/asset-5234975b44d2.jpg","50% 35%"],["assets/asset-b3939fd3348a.jpg","50% 35%"],["assets/asset-d227aa94616e.jpg","50% 30%"]],
    alt:"Thor, Brazilian Bull preto e branco do EGMS Bettas Kennel, sentado no asfalto",
-   rows:[["Raça","Brazilian Bull"],["Cor","Preto e branco"],["Nascimento","17/07/2023"],["Pai","Alcan Ferocious White"],["Mãe","Akyra II Ferocious White"],["Registro","AIC"]]},
+   rows:[["Raça","Brazilian Bull"],["Cor","Preto e branco"],["Nascimento","17/07/2023"],["Pai","Alcan Ferocious White"],["Mãe","Akyra II Ferocious White"],["Registro","AIC"]],
+   pedigreeAIC:"https://www.aic.net.br/animais/ed8bf0c4-dd64-4d3f-8abd-3666557ab918"},
   {name:"Tauros",
    treeIBC:{pai:"Braddock Mota MTK",mae:"CJS Kennel Jade",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"2,07%"}, sex:"macho", badge:"Macho", photos:[],
    swatch:"linear-gradient(90deg,#a893bd,#c3b2d4)",
@@ -1316,7 +1365,50 @@ var dogs = [
    treeIBC:{pai:"Braddock Mota MTK",mae:"CJS Kennel Jade",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"2,07%"}, sex:"macho", badge:"Macho", photos:[],
    swatch:"linear-gradient(90deg,#8a4b2a,#b06a3b)",
    rows:[["Raça","Brazilian Bull"],["Cor","Vermelho (Red)"],["Nascimento","02/11/2025"],["Pai","Braddock MTK"],["Mãe","Jade CJS"],["Papel no canil","Irmão da ninhada Braddock × Jade (02/11/2025)"],["Registro","IBC Pedex"]],
-   pedigree:"https://ibcpedex.com/en/pedigrees/PP3CZVGI"}
+   pedigree:"https://ibcpedex.com/en/pedigrees/PP3CZVGI"},
+  {name:"Bob Rabk",
+   treeIBC:{pai:"Braddock Mota MTK",mae:"CJS Kennel Jade",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"2,07%"}, sex:"macho", badge:"Macho", photos:[],
+   swatch:"linear-gradient(90deg,#5a3220,#7a4a2e)",
+   rows:[["Raça","Brazilian Bull"],["Cor","Chocolate"],["Nascimento","02/11/2025"],["Pai","Braddock MTK"],["Mãe","Jade CJS"],["Papel no canil","Irmão da ninhada Braddock × Jade (02/11/2025)"],["Registro","IBC Pedex"]],
+   pedigree:"https://ibcpedex.com/pedigree/PPTNXUGY"},
+  {name:"Puppy 8",
+   treeIBC:{pai:"Braddock Mota MTK",mae:"CJS Kennel Jade",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"2,07%"}, sex:"macho", badge:"Macho", photos:[],
+   swatch:"linear-gradient(90deg,#7d8aa0,#c9a877)",
+   rows:[["Raça","Brazilian Bull"],["Cor","Blue Fawn"],["Nascimento","02/11/2025"],["Pai","Braddock MTK"],["Mãe","Jade CJS"],["Papel no canil","Irmão da ninhada Braddock × Jade (02/11/2025)"],["Registro","IBC Pedex"]],
+   pedigree:"https://ibcpedex.com/pedigree/PPO98PPX"},
+  {name:"Puppy 9",
+   treeIBC:{pai:"Braddock Mota MTK",mae:"CJS Kennel Jade",avoPaterno:"Dinucci Bull Kennel Venom",avoPaterna:"Dinucci Bull Kennel Pantera of Mota",avoMaterno:"El Guapo NRK Olympus Bull Kennel",avoMaterna:"Aya Dani Bull Kennel",bisavos:["Monster World Bearzilla","Guardiao Noram Scarlate","Monster World Bearzilla","Dinucci Bull Kennel Raika","Akan Randig Bull Kennel","New Red Kennel Reia","Koda Blue Ferocious White","Athena V Ferocious White"],coi:"2,07%"}, sex:"macho", badge:"Macho", photos:[],
+   swatch:"linear-gradient(90deg,#6e5138,#a07a52)",
+   rows:[["Raça","Brazilian Bull"],["Cor","Sable"],["Nascimento","02/11/2025"],["Pai","Braddock MTK"],["Mãe","Jade CJS"],["Papel no canil","Irmão da ninhada Braddock × Jade (02/11/2025)"],["Registro","IBC Pedex"]],
+   pedigree:"https://ibcpedex.com/pedigree/PPETE32R"},
+  {name:"Ravena",
+   treeIBC:{pai:"Bless Ald Cassan Monster Bull Kennel",mae:"Áquila Ald Cassan Monster Bull Kennel",avoPaterno:"El Drogo Monster Bull",avoPaterna:"Akyra D Santos Pit Kennel",avoMaterno:"El Drogo Monster Bull",avoMaterna:"Akyra D Santos Pit Kennel",bisavos:["Big Block Randig Bull Kennel","Wind Monster Bull","Kovu Saymons Reis","Pandora Kadosh Bully Kennel","Big Block Randig Bull Kennel","Wind Monster Bull","Kovu Saymons Reis","Pandora Kadosh Bully Kennel"],coi:"25,89%"}, sex:"femea", badge:"Fêmea", photos:[],
+   swatch:"linear-gradient(90deg,#a893bd,#c3b2d4)",
+   rows:[["Raça","Pit Monster"],["Cor","Lilac Merle"],["Nascimento","17/01/2024"],["Pai","Bless Ald Cassan Monster Bull Kennel"],["Mãe","Áquila Ald Cassan Monster Bull Kennel"],["Registro","IBC Pedex"]],
+   pedigree:"https://ibcpedex.com/pedigree/PPQ3B99C", pedigreeAIC:"https://www.aic.net.br/animais/0dff0480-5db9-44c2-afac-fa71a9000c56"},
+  {"name": "Atena", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Preto"], ["Nascimento", "26/04/2025"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/8b71b085-fc0d-49b6-8701-9c8dd1d57ede"},
+  {"name": "Atena II", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor Preto"], ["Nascimento", "26/04/2025"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/037c1bcb-f6b5-4086-ba6d-812721108040"},
+  {"name": "Athena", "tree": {"pai": "Apolo Mota Kennel", "mae": "Safyra Japa Monster Bull", "avoPaterno": "Tânus Maximus Jr of Mota K Ferocious", "avoPaterna": "Dama of Piffer", "avoMaterno": "Bruxo Red Devils Bull", "avoMaterna": "Musa Black Angels Bullies", "bisavos": ["Tânus Maximus Ferocious White", "Ravena Beach Bull", "Blade Runner of Piffer", "", "Badass Redhunter Bulls", "Minas Bull Monster Sunshine", "Lil Koda Laudislan", "Payge Ferocious White"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Pit Monster"], ["Cor", "Azul/Fulvo"], ["Nascimento", "19/11/2023"], ["Pai", "Apolo Mota Kennel"], ["Mãe", "Safyra Japa Monster Bull"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/5e981b2a-ac94-4dfc-ab0a-de46c9b4b283"},
+  {"name": "Barney", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "macho", "badge": "Macho", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Azul"], ["Nascimento", "28/04/2026"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/bc662651-fa14-4892-b2a1-dabd73c6d179"},
+  {"name": "Baruk", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "macho", "badge": "Macho", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Azul/Merle"], ["Nascimento", "26/04/2025"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/22d769d0-1687-47b1-b89e-1f33d469631d"},
+  {"name": "Hanna", "tree": {"pai": "Apolo Mota Kennel", "mae": "Safyra Japa Monster Bull", "avoPaterno": "Tânus Maximus Jr of Mota K Ferocious", "avoPaterna": "Dama of Piffer", "avoMaterno": "Bruxo Red Devils Bull", "avoMaterna": "Musa Black Angels Bullies", "bisavos": ["Tânus Maximus Ferocious White", "Ravena Beach Bull", "Blade Runner of Piffer", "", "Badass Redhunter Bulls", "Minas Bull Monster Sunshine", "Lil Koda Laudislan", "Payge Ferocious White"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Pit Monster"], ["Cor", "Chocolate"], ["Nascimento", "19/11/2023"], ["Pai", "Apolo Mota Kennel"], ["Mãe", "Safyra Japa Monster Bull"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/4be9aa7a-d440-423d-95a9-bb4a27f7e511"},
+  {"name": "Kenay", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "macho", "badge": "Macho", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Chocolate"], ["Nascimento", "26/04/2025"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/7e484537-5d21-4fa8-9e84-25547b08ce6b"},
+  {"name": "Kiara A", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Azul"], ["Nascimento", "28/04/2026"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/ad779a77-e65f-484f-87b8-105669a33c34"},
+  {"name": "Luma", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Azul"], ["Nascimento", "28/04/2026"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/2778655a-5b22-46d1-a6ef-ba41588422c1"},
+  {"name": "Nala", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Chocolate"], ["Nascimento", "26/04/2025"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/ab008b73-0dc3-4024-a7e2-f13f583c530d"},
+  {"name": "Nala II", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor Preto"], ["Nascimento", "26/04/2025"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/75577ad0-1829-475f-994a-3a3998606b66"},
+  {"name": "Puppy 1", "tree": {"pai": "Thanos Blessed Brasil Grandi Kennel", "mae": "Jade CJS Kennel", "avoPaterno": "Thaurus Gorgonio's Kennel Bull", "avoPaterna": "Granfina Dani Bull", "avoMaterno": "El Guapo NRK Olympus Bull Kennel", "avoMaterna": "Aya Dani Bull Kennel", "bisavos": ["Macron Drogo San Bull Rio Ft. Fergas Bull", "Owriany Acca da Realeza Pits Kennel", "Tânus Maximus Jr of Mota K Ferocious", "Zafira American Style", "Akan Randig Bull Kennel", "Reia New Red Kennel", "Koda Blue Ferocious White", "Athena V Ferocious White"]}, "sex": "macho", "badge": "Macho", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Chocolate"], ["Nascimento", "16/12/2023"], ["Pai", "Thanos Blessed Brasil Grandi Kennel"], ["Mãe", "Jade CJS Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/e1d78060-b739-419e-80d6-cfdfedff7cbc"},
+  {"name": "Puppy 2", "tree": {"pai": "Thanos Blessed Brasil Grandi Kennel", "mae": "Jade CJS Kennel", "avoPaterno": "Thaurus Gorgonio's Kennel Bull", "avoPaterna": "Granfina Dani Bull", "avoMaterno": "El Guapo NRK Olympus Bull Kennel", "avoMaterna": "Aya Dani Bull Kennel", "bisavos": ["Macron Drogo San Bull Rio Ft. Fergas Bull", "Owriany Acca da Realeza Pits Kennel", "Tânus Maximus Jr of Mota K Ferocious", "Zafira American Style", "Akan Randig Bull Kennel", "Reia New Red Kennel", "Koda Blue Ferocious White", "Athena V Ferocious White"]}, "sex": "macho", "badge": "Macho", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Lilac"], ["Nascimento", "16/12/2023"], ["Pai", "Thanos Blessed Brasil Grandi Kennel"], ["Mãe", "Jade CJS Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/c33a6a82-ea03-44ec-a099-703b76e60396"},
+  {"name": "Puppy 3", "tree": {"pai": "Thanos Blessed Brasil Grandi Kennel", "mae": "Jade CJS Kennel", "avoPaterno": "Thaurus Gorgonio's Kennel Bull", "avoPaterna": "Granfina Dani Bull", "avoMaterno": "El Guapo NRK Olympus Bull Kennel", "avoMaterna": "Aya Dani Bull Kennel", "bisavos": ["Macron Drogo San Bull Rio Ft. Fergas Bull", "Owriany Acca da Realeza Pits Kennel", "Tânus Maximus Jr of Mota K Ferocious", "Zafira American Style", "Akan Randig Bull Kennel", "Reia New Red Kennel", "Koda Blue Ferocious White", "Athena V Ferocious White"]}, "sex": "macho", "badge": "Macho", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tri Reverso"], ["Nascimento", "16/12/2023"], ["Pai", "Thanos Blessed Brasil Grandi Kennel"], ["Mãe", "Jade CJS Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/8201c712-d5a6-465f-a094-3dbc458b9acb"},
+  {"name": "Puppy 4", "tree": {"pai": "Thanos Blessed Brasil Grandi Kennel", "mae": "Jade CJS Kennel", "avoPaterno": "Thaurus Gorgonio's Kennel Bull", "avoPaterna": "Granfina Dani Bull", "avoMaterno": "El Guapo NRK Olympus Bull Kennel", "avoMaterna": "Aya Dani Bull Kennel", "bisavos": ["Macron Drogo San Bull Rio Ft. Fergas Bull", "Owriany Acca da Realeza Pits Kennel", "Tânus Maximus Jr of Mota K Ferocious", "Zafira American Style", "Akan Randig Bull Kennel", "Reia New Red Kennel", "Koda Blue Ferocious White", "Athena V Ferocious White"]}, "sex": "macho", "badge": "Macho", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Chocolate"], ["Nascimento", "16/12/2023"], ["Pai", "Thanos Blessed Brasil Grandi Kennel"], ["Mãe", "Jade CJS Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/31fef125-7e5c-4d38-8732-e82ca12ba2e0"},
+  {"name": "Puppy 5", "tree": {"pai": "Thanos Blessed Brasil Grandi Kennel", "mae": "Jade CJS Kennel", "avoPaterno": "Thaurus Gorgonio's Kennel Bull", "avoPaterna": "Granfina Dani Bull", "avoMaterno": "El Guapo NRK Olympus Bull Kennel", "avoMaterna": "Aya Dani Bull Kennel", "bisavos": ["Macron Drogo San Bull Rio Ft. Fergas Bull", "Owriany Acca da Realeza Pits Kennel", "Tânus Maximus Jr of Mota K Ferocious", "Zafira American Style", "Akan Randig Bull Kennel", "Reia New Red Kennel", "Koda Blue Ferocious White", "Athena V Ferocious White"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Chocolate"], ["Nascimento", "16/12/2023"], ["Pai", "Thanos Blessed Brasil Grandi Kennel"], ["Mãe", "Jade CJS Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/38a4ad4a-c5bb-45a8-975e-9b4d3c21fcb6"},
+  {"name": "Puppy 6", "tree": {"pai": "Thanos Blessed Brasil Grandi Kennel", "mae": "Jade CJS Kennel", "avoPaterno": "Thaurus Gorgonio's Kennel Bull", "avoPaterna": "Granfina Dani Bull", "avoMaterno": "El Guapo NRK Olympus Bull Kennel", "avoMaterna": "Aya Dani Bull Kennel", "bisavos": ["Macron Drogo San Bull Rio Ft. Fergas Bull", "Owriany Acca da Realeza Pits Kennel", "Tânus Maximus Jr of Mota K Ferocious", "Zafira American Style", "Akan Randig Bull Kennel", "Reia New Red Kennel", "Koda Blue Ferocious White", "Athena V Ferocious White"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Chocolate"], ["Nascimento", "16/12/2023"], ["Pai", "Thanos Blessed Brasil Grandi Kennel"], ["Mãe", "Jade CJS Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/b6bbc6ee-1f22-40af-ad6b-aecf5163137f"},
+  {"name": "Puppy 7", "tree": {"pai": "Thanos Blessed Brasil Grandi Kennel", "mae": "Jade CJS Kennel", "avoPaterno": "Thaurus Gorgonio's Kennel Bull", "avoPaterna": "Granfina Dani Bull", "avoMaterno": "El Guapo NRK Olympus Bull Kennel", "avoMaterna": "Aya Dani Bull Kennel", "bisavos": ["Macron Drogo San Bull Rio Ft. Fergas Bull", "Owriany Acca da Realeza Pits Kennel", "Tânus Maximus Jr of Mota K Ferocious", "Zafira American Style", "Akan Randig Bull Kennel", "Reia New Red Kennel", "Koda Blue Ferocious White", "Athena V Ferocious White"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Azul/Fulvo"], ["Nascimento", "16/12/2023"], ["Pai", "Thanos Blessed Brasil Grandi Kennel"], ["Mãe", "Jade CJS Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/c15d33f1-a1fa-4ee2-ba66-7144ad682799"},
+  {"name": "Puppy 8 EGMS", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "macho", "badge": "Macho", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Azul"], ["Nascimento", "28/04/2026"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/4e546564-52d2-4667-ac80-6f91ece4b099"},
+  {"name": "Rambo", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "macho", "badge": "Macho", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Lilac"], ["Nascimento", "28/04/2026"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/aa3f180d-3bb9-4b9c-9282-f58e2f5271e4"},
+  {"name": "Ravena EGMS", "tree": {"pai": "Thanos Blessed Brasil Grandi Kennel", "mae": "Jade CJS Kennel", "avoPaterno": "Thaurus Gorgonio's Kennel Bull", "avoPaterna": "Granfina Dani Bull", "avoMaterno": "El Guapo NRK Olympus Bull Kennel", "avoMaterna": "Aya Dani Bull Kennel", "bisavos": ["Macron Drogo San Bull Rio Ft. Fergas Bull", "Owriany Acca da Realeza Pits Kennel", "Tânus Maximus Jr of Mota K Ferocious", "Zafira American Style", "Akan Randig Bull Kennel", "Reia New Red Kennel", "Koda Blue Ferocious White", "Athena V Ferocious White"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Chocolate"], ["Nascimento", "16/12/2023"], ["Pai", "Thanos Blessed Brasil Grandi Kennel"], ["Mãe", "Jade CJS Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/3f5a8db5-9bd9-48e0-8b8a-7a506e5d458a"},
+  {"name": "Ravena II", "tree": {"pai": "Horus Ota Pit Bull Kennel", "mae": "Gamora EGMS Bettas Kennel", "avoPaterno": "White Boy Lukinha Kennel", "avoPaterna": "Athena Ota Pit Bull Kennel", "avoMaterno": "Thanos Blessed Brasil Grandi Kennel", "avoMaterna": "Jade CJS Kennel", "bisavos": ["Gios Raj of Mr Bull", "Honda Lukinha Kennel", "Revoada A.M Bulls", "Kiara Ota Pit Bull Kennel", "Thaurus Gorgonio's Kennel Bull", "Granfina Dani Bull", "El Guapo NRK Olympus Bull Kennel", "Aya Dani Bull Kennel"]}, "sex": "femea", "badge": "Fêmea", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor Preto"], ["Nascimento", "28/04/2026"], ["Pai", "Horus Ota Pit Bull Kennel"], ["Mãe", "Gamora EGMS Bettas Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/b96d555a-c876-4d31-ab3b-1626a9087270"},
+  {"name": "Zeus", "tree": {"pai": "Thanos Blessed Brasil Grandi Kennel", "mae": "Jade CJS Kennel", "avoPaterno": "Thaurus Gorgonio's Kennel Bull", "avoPaterna": "Granfina Dani Bull", "avoMaterno": "El Guapo NRK Olympus Bull Kennel", "avoMaterna": "Aya Dani Bull Kennel", "bisavos": ["Macron Drogo San Bull Rio Ft. Fergas Bull", "Owriany Acca da Realeza Pits Kennel", "Tânus Maximus Jr of Mota K Ferocious", "Zafira American Style", "Akan Randig Bull Kennel", "Reia New Red Kennel", "Koda Blue Ferocious White", "Athena V Ferocious White"]}, "sex": "macho", "badge": "Macho", "photos": [], "rows": [["Raça", "Brazilian Bull"], ["Cor", "Tricolor/Azul"], ["Nascimento", "16/12/2023"], ["Pai", "Thanos Blessed Brasil Grandi Kennel"], ["Mãe", "Jade CJS Kennel"], ["Registro", "AIC"]], "pedigreeAIC": "https://www.aic.net.br/animais/a9cfcd9b-2822-4e8a-8d14-86c3e383391f"}
 ];
 
 /* Vídeos: nada é baixado até o toque (poster + clique para assistir) */
@@ -1385,7 +1477,7 @@ dogs.forEach(function(d){
       html += '</div>';
     }
   } else {
-    html += '<div class="dog-soon"><div class="swatch" style="background:' + d.swatch + '" aria-hidden="true"></div>Foto em breve</div>';
+    html += '<div class="dog-soon">' + (d.noLogo ? '<div class="swatch" style="background:' + d.swatch + '" aria-hidden="true"></div>' : '<img src="assets/asset-eccfd3a51260.jpg" alt="Logo do EGMS Bettas Kennel" loading="lazy">') + 'Foto em breve</div>';
   }
   html += '<div class="dog-body"><div class="dog-top"><h3>' + d.name + '</h3><div class="dog-badges">' +
     (d.badge ? '<span class="sex' + (d.badgeClass ? ' ' + d.badgeClass : '') + '">' + d.badge + '</span>' : '') +
@@ -1833,15 +1925,6 @@ document.getElementById("contract-download").addEventListener("click", function(
       document.querySelectorAll('.hero-logo,.footer-logo').forEach(function(img){ img.src = 'assets/logo-natal.jpg'; });
     }
   }catch(e){}
-})();
-</script>
-<script>
-(function(){
-  document.querySelectorAll('[data-waitlist]').forEach(function(a){
-    a.addEventListener('click',function(){
-      try{ if(typeof gtag==='function'){ gtag('event','lista_proxima_ninhada',{procura:a.getAttribute('data-waitlist')}); } }catch(e){}
-    });
-  });
 })();
 </script>
 </body>
