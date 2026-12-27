@@ -1934,5 +1934,12 @@ document.getElementById("contract-download").addEventListener("click", function(
   }catch(e){}
 })();
 </script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
+</script>
 </body>
 </html>
